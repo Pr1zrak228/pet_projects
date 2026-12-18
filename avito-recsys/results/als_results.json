@@ -1,0 +1,693 @@
+{
+  "k": 200,
+  "parameters": {
+    "factors": 64,
+    "iterations": 12,
+    "regularization": 0.1,
+    "random_state": 42,
+    "num_threads": 5
+  },
+  "event_weight": 10.0,
+  "contact_bonus": 20.0,
+  "allow_seen": true,
+  "cold_start": "global",
+  "search": "exact inner product over all items in the 14-day history",
+  "validation": {
+    "history_start": "2026-03-18",
+    "cutoff": "2026-04-01",
+    "end_exclusive": "2026-04-08",
+    "train_users": 74694,
+    "train_items": 7333452,
+    "train_pairs": 10970515,
+    "target_pairs": 292253,
+    "users": 42926,
+    "users_with_new_targets": 40731,
+    "als_mean_seen_slots": 8.632227554395937,
+    "models": {
+      "global": {
+        "recall@200": 0.000347088482907529,
+        "hits": 68,
+        "hits_new_to_user": 55,
+        "recall_new_to_user@200": 0.00027409212566147946,
+        "users_with_hits": 67
+      },
+      "region": {
+        "recall@200": 0.003158330414833613,
+        "hits": 699,
+        "hits_new_to_user": 459,
+        "recall_new_to_user@200": 0.002353195369903566,
+        "users_with_hits": 594
+      },
+      "category": {
+        "recall@200": 0.0024425860746023543,
+        "hits": 662,
+        "hits_new_to_user": 518,
+        "recall_new_to_user@200": 0.0020177082408655107,
+        "users_with_hits": 519
+      },
+      "region_category": {
+        "recall@200": 0.01713131464155367,
+        "hits": 3992,
+        "hits_new_to_user": 2129,
+        "recall_new_to_user@200": 0.009491787288881472,
+        "users_with_hits": 2746
+      },
+      "als": {
+        "recall@200": 0.01348180077919445,
+        "hits": 7033,
+        "hits_new_to_user": 1793,
+        "recall_new_to_user@200": 0.0062149576131980905,
+        "users_with_hits": 3081
+      }
+    },
+    "als_vs_region_category": {
+      "delta": -0.003649513862359218,
+      "ci95": [
+        -0.004663682317524221,
+        -0.0026353454071942153
+      ],
+      "better": 2495,
+      "worse": 2043,
+      "equal": 38388
+    },
+    "history_rule": {
+      "als_min_history": 201,
+      "recall@200": 0.02093954213182593,
+      "hits": 7895,
+      "hits_new_to_user": 2216,
+      "recall_new_to_user@200": 0.009414704737806437,
+      "users_with_hits": 3951,
+      "vs_region_category": {
+        "delta": 0.0038082274902722594,
+        "ci95": [
+          0.003308449228597672,
+          0.004308005751946847
+        ],
+        "better": 1786,
+        "worse": 485,
+        "equal": 40655
+      }
+    },
+    "segments": {
+      "0": {
+        "users": 3076,
+        "users_with_new_targets": 3076,
+        "als_mean_seen_slots": 0.0,
+        "models": {
+          "global": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "region": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "category": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "region_category": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "als": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          }
+        },
+        "als_vs_region_category": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "worse": 0,
+          "equal": 3076
+        }
+      },
+      "1–10": {
+        "users": 3003,
+        "users_with_new_targets": 2876,
+        "als_mean_seen_slots": 0.18514818514818515,
+        "models": {
+          "global": {
+            "recall@200": 0.000370888858311893,
+            "hits": 8,
+            "hits_new_to_user": 8,
+            "recall_new_to_user@200": 0.0003874787891544422,
+            "users_with_hits": 8
+          },
+          "region": {
+            "recall@200": 0.006552250330822829,
+            "hits": 74,
+            "hits_new_to_user": 67,
+            "recall_new_to_user@200": 0.006327702573203185,
+            "users_with_hits": 59
+          },
+          "category": {
+            "recall@200": 0.004380124124951592,
+            "hits": 81,
+            "hits_new_to_user": 76,
+            "recall_new_to_user@200": 0.004315709964699128,
+            "users_with_hits": 54
+          },
+          "region_category": {
+            "recall@200": 0.029742591573566526,
+            "hits": 355,
+            "hits_new_to_user": 296,
+            "recall_new_to_user@200": 0.02286972134035703,
+            "users_with_hits": 233
+          },
+          "als": {
+            "recall@200": 0.010813596504595473,
+            "hits": 192,
+            "hits_new_to_user": 177,
+            "recall_new_to_user@200": 0.011001727594353843,
+            "users_with_hits": 98
+          }
+        },
+        "als_vs_region_category": {
+          "delta": -0.018928995068971055,
+          "ci95": [
+            -0.02372842842305303,
+            -0.01412956171488908
+          ],
+          "better": 49,
+          "worse": 185,
+          "equal": 2769
+        }
+      },
+      "11–50": {
+        "users": 7988,
+        "users_with_new_targets": 7470,
+        "als_mean_seen_slots": 0.8360040060090135,
+        "models": {
+          "global": {
+            "recall@200": 0.0003155163967955736,
+            "hits": 14,
+            "hits_new_to_user": 13,
+            "recall_new_to_user@200": 0.000204830687730027,
+            "users_with_hits": 13
+          },
+          "region": {
+            "recall@200": 0.003818928991358673,
+            "hits": 141,
+            "hits_new_to_user": 110,
+            "recall_new_to_user@200": 0.0030429851518202224,
+            "users_with_hits": 112
+          },
+          "category": {
+            "recall@200": 0.003569009484107604,
+            "hits": 163,
+            "hits_new_to_user": 140,
+            "recall_new_to_user@200": 0.0030495479405410653,
+            "users_with_hits": 115
+          },
+          "region_category": {
+            "recall@200": 0.02840182568684893,
+            "hits": 934,
+            "hits_new_to_user": 589,
+            "recall_new_to_user@200": 0.01700421611381154,
+            "users_with_hits": 630
+          },
+          "als": {
+            "recall@200": 0.012127337501231778,
+            "hits": 494,
+            "hits_new_to_user": 407,
+            "recall_new_to_user@200": 0.010048086142813353,
+            "users_with_hits": 322
+          }
+        },
+        "als_vs_region_category": {
+          "delta": -0.01627448818561715,
+          "ci95": [
+            -0.0191898570414913,
+            -0.013359119329743
+          ],
+          "better": 185,
+          "worse": 506,
+          "equal": 7297
+        }
+      },
+      "51–200": {
+        "users": 15491,
+        "users_with_new_targets": 14549,
+        "als_mean_seen_slots": 3.024982247756762,
+        "models": {
+          "global": {
+            "recall@200": 0.0002825254134937893,
+            "hits": 19,
+            "hits_new_to_user": 14,
+            "recall_new_to_user@200": 0.00020084748356973402,
+            "users_with_hits": 19
+          },
+          "region": {
+            "recall@200": 0.0035013903509260665,
+            "hits": 259,
+            "hits_new_to_user": 162,
+            "recall_new_to_user@200": 0.0024685762844181692,
+            "users_with_hits": 225
+          },
+          "category": {
+            "recall@200": 0.0025611868286083105,
+            "hits": 230,
+            "hits_new_to_user": 177,
+            "recall_new_to_user@200": 0.0020346588980875184,
+            "users_with_hits": 180
+          },
+          "region_category": {
+            "recall@200": 0.018696650318848408,
+            "hits": 1618,
+            "hits_new_to_user": 821,
+            "recall_new_to_user@200": 0.009774302674549063,
+            "users_with_hits": 1111
+          },
+          "als": {
+            "recall@200": 0.010092517500810258,
+            "hits": 1359,
+            "hits_new_to_user": 699,
+            "recall_new_to_user@200": 0.0067339384408862035,
+            "users_with_hits": 684
+          }
+        },
+        "als_vs_region_category": {
+          "delta": -0.008604132818038148,
+          "ci95": [
+            -0.010272820330277162,
+            -0.006935445305799134
+          ],
+          "better": 475,
+          "worse": 867,
+          "equal": 14149
+        }
+      },
+      "201+": {
+        "users": 13368,
+        "users_with_new_targets": 12760,
+        "als_mean_seen_slots": 23.67242669060443,
+        "models": {
+          "global": {
+            "recall@200": 0.0003422149398995469,
+            "hits": 20,
+            "hits_new_to_user": 13,
+            "recall_new_to_user@200": 0.00025734926298939505,
+            "users_with_hits": 20
+          },
+          "region": {
+            "recall@200": 0.002157299179634383,
+            "hits": 218,
+            "hits_new_to_user": 113,
+            "recall_new_to_user@200": 0.0013079503968453988,
+            "users_with_hits": 191
+          },
+          "category": {
+            "recall@200": 0.0015857778776902055,
+            "hits": 181,
+            "hits_new_to_user": 118,
+            "recall_new_to_user@200": 0.0011814460481924646,
+            "users_with_hits": 163
+          },
+          "region_category": {
+            "recall@200": 0.009518592955634135,
+            "hits": 1078,
+            "hits_new_to_user": 416,
+            "recall_new_to_user@200": 0.0038632586210981534,
+            "users_with_hits": 765
+          },
+          "als": {
+            "recall@200": 0.021747196579768414,
+            "hits": 4981,
+            "hits_new_to_user": 503,
+            "recall_new_to_user@200": 0.0036172045938381784,
+            "users_with_hits": 1970
+          }
+        },
+        "als_vs_region_category": {
+          "delta": 0.012228603624134277,
+          "ci95": [
+            0.010632970021808122,
+            0.013824237226460432
+          ],
+          "better": 1786,
+          "worse": 485,
+          "equal": 11097
+        }
+      }
+    }
+  },
+  "test": {
+    "history_start": "2026-03-25",
+    "cutoff": "2026-04-08",
+    "end_exclusive": "2026-04-15",
+    "train_users": 77459,
+    "train_items": 7495880,
+    "train_pairs": 11309553,
+    "target_pairs": 320186,
+    "users": 48093,
+    "users_with_new_targets": 45659,
+    "als_mean_seen_slots": 7.913064271307674,
+    "models": {
+      "global": {
+        "recall@200": 0.0006915159993040166,
+        "hits": 186,
+        "hits_new_to_user": 156,
+        "recall_new_to_user@200": 0.0006658400830265583,
+        "users_with_hits": 170
+      },
+      "region": {
+        "recall@200": 0.0031821615995196915,
+        "hits": 815,
+        "hits_new_to_user": 546,
+        "recall_new_to_user@200": 0.002538017570118496,
+        "users_with_hits": 706
+      },
+      "category": {
+        "recall@200": 0.002593119127998528,
+        "hits": 814,
+        "hits_new_to_user": 670,
+        "recall_new_to_user@200": 0.0023517971491930543,
+        "users_with_hits": 636
+      },
+      "region_category": {
+        "recall@200": 0.017365948926496524,
+        "hits": 4452,
+        "hits_new_to_user": 2450,
+        "recall_new_to_user@200": 0.010421189658474439,
+        "users_with_hits": 3114
+      },
+      "als": {
+        "recall@200": 0.014041826397375022,
+        "hits": 7656,
+        "hits_new_to_user": 2239,
+        "recall_new_to_user@200": 0.007007472788603373,
+        "users_with_hits": 3375
+      }
+    },
+    "als_vs_region_category": {
+      "delta": -0.003324122529121501,
+      "ci95": [
+        -0.0042802600485529075,
+        -0.0023679850096900946
+      ],
+      "better": 2681,
+      "worse": 2253,
+      "equal": 43159
+    },
+    "history_rule": {
+      "als_min_history": 201,
+      "recall@200": 0.021470304550698,
+      "hits": 8597,
+      "hits_new_to_user": 2610,
+      "recall_new_to_user@200": 0.010534830485117164,
+      "users_with_hits": 4332,
+      "vs_region_category": {
+        "delta": 0.004104355624201476,
+        "ci95": [
+          0.003649585622018623,
+          0.004559125626384329
+        ],
+        "better": 1848,
+        "worse": 504,
+        "equal": 45741
+      }
+    },
+    "segments": {
+      "0": {
+        "users": 4663,
+        "users_with_new_targets": 4663,
+        "als_mean_seen_slots": 0.0,
+        "models": {
+          "global": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "region": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "category": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "region_category": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "als": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          }
+        },
+        "als_vs_region_category": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "worse": 0,
+          "equal": 4663
+        }
+      },
+      "1–10": {
+        "users": 3544,
+        "users_with_new_targets": 3417,
+        "als_mean_seen_slots": 0.1873589164785553,
+        "models": {
+          "global": {
+            "recall@200": 0.0010206408774782304,
+            "hits": 18,
+            "hits_new_to_user": 18,
+            "recall_new_to_user@200": 0.0010585751448003655,
+            "users_with_hits": 15
+          },
+          "region": {
+            "recall@200": 0.00698673565140976,
+            "hits": 76,
+            "hits_new_to_user": 68,
+            "recall_new_to_user@200": 0.006356603733719637,
+            "users_with_hits": 64
+          },
+          "category": {
+            "recall@200": 0.004962795163299744,
+            "hits": 87,
+            "hits_new_to_user": 83,
+            "recall_new_to_user@200": 0.005150753397194203,
+            "users_with_hits": 66
+          },
+          "region_category": {
+            "recall@200": 0.030057926615445013,
+            "hits": 373,
+            "hits_new_to_user": 295,
+            "recall_new_to_user@200": 0.022509851931610276,
+            "users_with_hits": 257
+          },
+          "als": {
+            "recall@200": 0.01454251288882729,
+            "hits": 210,
+            "hits_new_to_user": 191,
+            "recall_new_to_user@200": 0.013140006031255341,
+            "users_with_hits": 139
+          }
+        },
+        "als_vs_region_category": {
+          "delta": -0.015515413726617725,
+          "ci95": [
+            -0.020105768521123994,
+            -0.010925058932111454
+          ],
+          "better": 80,
+          "worse": 201,
+          "equal": 3263
+        }
+      },
+      "11–50": {
+        "users": 9156,
+        "users_with_new_targets": 8617,
+        "als_mean_seen_slots": 0.8520096111839232,
+        "models": {
+          "global": {
+            "recall@200": 0.0006406289575994259,
+            "hits": 31,
+            "hits_new_to_user": 27,
+            "recall_new_to_user@200": 0.0006220292525739317,
+            "users_with_hits": 29
+          },
+          "region": {
+            "recall@200": 0.004797761405366661,
+            "hits": 178,
+            "hits_new_to_user": 130,
+            "recall_new_to_user@200": 0.003959497337076253,
+            "users_with_hits": 152
+          },
+          "category": {
+            "recall@200": 0.0035868012529103196,
+            "hits": 207,
+            "hits_new_to_user": 181,
+            "recall_new_to_user@200": 0.0034444245681347564,
+            "users_with_hits": 148
+          },
+          "region_category": {
+            "recall@200": 0.02934573298871888,
+            "hits": 1120,
+            "hits_new_to_user": 737,
+            "recall_new_to_user@200": 0.01980081468553723,
+            "users_with_hits": 758
+          },
+          "als": {
+            "recall@200": 0.01375268343153979,
+            "hits": 708,
+            "hits_new_to_user": 582,
+            "recall_new_to_user@200": 0.011982218573203075,
+            "users_with_hits": 411
+          }
+        },
+        "als_vs_region_category": {
+          "delta": -0.015593049557179089,
+          "ci95": [
+            -0.018355241674385972,
+            -0.012830857439972206
+          ],
+          "better": 260,
+          "worse": 586,
+          "equal": 8310
+        }
+      },
+      "51–200": {
+        "users": 16755,
+        "users_with_new_targets": 15637,
+        "als_mean_seen_slots": 3.019934347955834,
+        "models": {
+          "global": {
+            "recall@200": 0.0006725032132193065,
+            "hits": 59,
+            "hits_new_to_user": 48,
+            "recall_new_to_user@200": 0.0005981619374340852,
+            "users_with_hits": 54
+          },
+          "region": {
+            "recall@200": 0.002863579050738292,
+            "hits": 298,
+            "hits_new_to_user": 192,
+            "recall_new_to_user@200": 0.0022677785526285642,
+            "users_with_hits": 262
+          },
+          "category": {
+            "recall@200": 0.0028176366281750893,
+            "hits": 276,
+            "hits_new_to_user": 235,
+            "recall_new_to_user@200": 0.0025178391950273775,
+            "users_with_hits": 211
+          },
+          "region_category": {
+            "recall@200": 0.01957973611205505,
+            "hits": 1848,
+            "hits_new_to_user": 960,
+            "recall_new_to_user@200": 0.0107849416499155,
+            "users_with_hits": 1271
+          },
+          "als": {
+            "recall@200": 0.010060117381222644,
+            "hits": 1482,
+            "hits_new_to_user": 848,
+            "recall_new_to_user@200": 0.006841345120937633,
+            "users_with_hits": 779
+          }
+        },
+        "als_vs_region_category": {
+          "delta": -0.009519618730832407,
+          "ci95": [
+            -0.011113610023094394,
+            -0.00792562743857042
+          ],
+          "better": 493,
+          "worse": 962,
+          "equal": 15300
+        }
+      },
+      "201+": {
+        "users": 13975,
+        "users_with_new_targets": 13325,
+        "als_mean_seen_slots": 23.005295169946333,
+        "models": {
+          "global": {
+            "recall@200": 0.0005225616275476145,
+            "hits": 53,
+            "hits_new_to_user": 38,
+            "recall_new_to_user@200": 0.0005153634468700138,
+            "users_with_hits": 51
+          },
+          "region": {
+            "recall@200": 0.0022302252141645517,
+            "hits": 238,
+            "hits_new_to_user": 131,
+            "recall_new_to_user@200": 0.0014543225987530195,
+            "users_with_hits": 207
+          },
+          "category": {
+            "recall@200": 0.0015648471785961314,
+            "hits": 219,
+            "hits_new_to_user": 146,
+            "recall_new_to_user@200": 0.0011650870404529307,
+            "users_with_hits": 190
+          },
+          "region_category": {
+            "recall@200": 0.00906644301453812,
+            "hits": 1086,
+            "hits_new_to_user": 433,
+            "recall_new_to_user@200": 0.004085061386451907,
+            "users_with_hits": 807
+          },
+          "als": {
+            "recall@200": 0.02319100652328385,
+            "hits": 5231,
+            "hits_new_to_user": 593,
+            "recall_new_to_user@200": 0.004474459247891315,
+            "users_with_hits": 2025
+          }
+        },
+        "als_vs_region_category": {
+          "delta": 0.01412456350874573,
+          "ci95": [
+            0.012571976704732738,
+            0.01567715031275872
+          ],
+          "better": 1848,
+          "worse": 504,
+          "equal": 11623
+        }
+      }
+    }
+  }
+}

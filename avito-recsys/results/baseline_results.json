@@ -1,0 +1,43 @@
+{
+  "model": "Global popularity by distinct users over 14 days, item_id ascending for ties",
+  "metric": "Mean per-user Recall@200 over users with at least one distinct contact target in the following 7 days",
+  "source": "https://www.kaggle.com/datasets/nikitakuznetsof/avito-ml-cup-2026/versions/4",
+  "dataset_description": "https://ods.ai/competitions/avitotechmlcup2026/dataset",
+  "events": 96807172,
+  "users": 94408,
+  "files": {
+    "data/contact_eids.csv": {
+      "bytes": 37,
+      "sha256": "c05bf50edab92076bfa4f2ad88c3a07abe324453c68487f20f9530e1cd6a0ec9"
+    },
+    "data/eval_user_events.pq": {
+      "bytes": 705713049,
+      "sha256": "dd3a91849d1edfb2647e399b2191e9190aaaa0b81cf92674739aa2fd0ad5d872"
+    }
+  },
+  "python": "3.13.1",
+  "duckdb": "2.0.1",
+  "command_from_outputs": "python baseline.py data/eval_user_events.pq data/contact_eids.csv --cutoff YYYY-MM-DD --k 200",
+  "runs": {
+    "validation": {
+      "users_with_targets": 42926,
+      "unique_target_pairs": 292253,
+      "hits": 68,
+      "candidate_count": 200,
+      "recall@200": 0.0003470884829075289,
+      "popularity_start": "2026-03-18",
+      "cutoff": "2026-04-01",
+      "holdout_end_exclusive": "2026-04-08"
+    },
+    "test": {
+      "users_with_targets": 48093,
+      "unique_target_pairs": 320186,
+      "hits": 186,
+      "candidate_count": 200,
+      "recall@200": 0.0006915159993040167,
+      "popularity_start": "2026-03-25",
+      "cutoff": "2026-04-08",
+      "holdout_end_exclusive": "2026-04-15"
+    }
+  }
+}

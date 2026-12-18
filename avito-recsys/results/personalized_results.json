@@ -1,0 +1,626 @@
+{
+  "eda": {
+    "events": 96807172,
+    "users": 94408,
+    "items": 30465785,
+    "event_types": 17,
+    "contact_events": 4043027,
+    "incomplete_rows": 0,
+    "first_event": "2026-01-21 00:00:00",
+    "last_event": "2026-04-14 23:59:59",
+    "daily": [
+      {
+        "day": "2026-01-21",
+        "active_users": 36686,
+        "contact_users": 11077
+      },
+      {
+        "day": "2026-01-22",
+        "active_users": 36745,
+        "contact_users": 11028
+      },
+      {
+        "day": "2026-01-23",
+        "active_users": 35880,
+        "contact_users": 10613
+      },
+      {
+        "day": "2026-01-24",
+        "active_users": 34602,
+        "contact_users": 9883
+      },
+      {
+        "day": "2026-01-25",
+        "active_users": 35402,
+        "contact_users": 10027
+      },
+      {
+        "day": "2026-01-26",
+        "active_users": 37387,
+        "contact_users": 11344
+      },
+      {
+        "day": "2026-01-27",
+        "active_users": 37109,
+        "contact_users": 11246
+      },
+      {
+        "day": "2026-01-28",
+        "active_users": 36943,
+        "contact_users": 11199
+      },
+      {
+        "day": "2026-01-29",
+        "active_users": 36740,
+        "contact_users": 11135
+      },
+      {
+        "day": "2026-01-30",
+        "active_users": 36145,
+        "contact_users": 10714
+      },
+      {
+        "day": "2026-01-31",
+        "active_users": 34803,
+        "contact_users": 9882
+      },
+      {
+        "day": "2026-02-01",
+        "active_users": 35746,
+        "contact_users": 10016
+      },
+      {
+        "day": "2026-02-02",
+        "active_users": 37688,
+        "contact_users": 11284
+      },
+      {
+        "day": "2026-02-03",
+        "active_users": 37605,
+        "contact_users": 11532
+      },
+      {
+        "day": "2026-02-04",
+        "active_users": 37291,
+        "contact_users": 11460
+      },
+      {
+        "day": "2026-02-05",
+        "active_users": 37331,
+        "contact_users": 11302
+      },
+      {
+        "day": "2026-02-06",
+        "active_users": 36733,
+        "contact_users": 11061
+      },
+      {
+        "day": "2026-02-07",
+        "active_users": 35755,
+        "contact_users": 11488
+      },
+      {
+        "day": "2026-02-08",
+        "active_users": 36179,
+        "contact_users": 10339
+      },
+      {
+        "day": "2026-02-09",
+        "active_users": 38139,
+        "contact_users": 11819
+      },
+      {
+        "day": "2026-02-10",
+        "active_users": 37839,
+        "contact_users": 11892
+      },
+      {
+        "day": "2026-02-11",
+        "active_users": 37666,
+        "contact_users": 11756
+      },
+      {
+        "day": "2026-02-12",
+        "active_users": 37612,
+        "contact_users": 11910
+      },
+      {
+        "day": "2026-02-13",
+        "active_users": 36812,
+        "contact_users": 11225
+      },
+      {
+        "day": "2026-02-14",
+        "active_users": 35025,
+        "contact_users": 10198
+      },
+      {
+        "day": "2026-02-15",
+        "active_users": 36268,
+        "contact_users": 10624
+      },
+      {
+        "day": "2026-02-16",
+        "active_users": 38144,
+        "contact_users": 11301
+      },
+      {
+        "day": "2026-02-17",
+        "active_users": 37872,
+        "contact_users": 10735
+      },
+      {
+        "day": "2026-02-18",
+        "active_users": 37713,
+        "contact_users": 11360
+      },
+      {
+        "day": "2026-02-19",
+        "active_users": 37710,
+        "contact_users": 11638
+      },
+      {
+        "day": "2026-02-20",
+        "active_users": 36615,
+        "contact_users": 11138
+      },
+      {
+        "day": "2026-02-21",
+        "active_users": 35460,
+        "contact_users": 10194
+      },
+      {
+        "day": "2026-02-22",
+        "active_users": 35355,
+        "contact_users": 10216
+      },
+      {
+        "day": "2026-02-23",
+        "active_users": 36041,
+        "contact_users": 10313
+      },
+      {
+        "day": "2026-02-24",
+        "active_users": 38829,
+        "contact_users": 12133
+      },
+      {
+        "day": "2026-02-25",
+        "active_users": 38948,
+        "contact_users": 12104
+      },
+      {
+        "day": "2026-02-26",
+        "active_users": 38632,
+        "contact_users": 12135
+      },
+      {
+        "day": "2026-02-27",
+        "active_users": 37763,
+        "contact_users": 11826
+      },
+      {
+        "day": "2026-02-28",
+        "active_users": 36601,
+        "contact_users": 10934
+      },
+      {
+        "day": "2026-03-01",
+        "active_users": 37179,
+        "contact_users": 11014
+      },
+      {
+        "day": "2026-03-02",
+        "active_users": 39130,
+        "contact_users": 12539
+      },
+      {
+        "day": "2026-03-03",
+        "active_users": 39111,
+        "contact_users": 12540
+      },
+      {
+        "day": "2026-03-04",
+        "active_users": 38935,
+        "contact_users": 12431
+      },
+      {
+        "day": "2026-03-05",
+        "active_users": 38832,
+        "contact_users": 12398
+      },
+      {
+        "day": "2026-03-06",
+        "active_users": 37739,
+        "contact_users": 11536
+      },
+      {
+        "day": "2026-03-07",
+        "active_users": 35794,
+        "contact_users": 10640
+      },
+      {
+        "day": "2026-03-08",
+        "active_users": 34139,
+        "contact_users": 9197
+      },
+      {
+        "day": "2026-03-09",
+        "active_users": 37951,
+        "contact_users": 11222
+      },
+      {
+        "day": "2026-03-10",
+        "active_users": 40406,
+        "contact_users": 12795
+      },
+      {
+        "day": "2026-03-11",
+        "active_users": 40253,
+        "contact_users": 13038
+      },
+      {
+        "day": "2026-03-12",
+        "active_users": 39954,
+        "contact_users": 12895
+      },
+      {
+        "day": "2026-03-13",
+        "active_users": 39571,
+        "contact_users": 12884
+      },
+      {
+        "day": "2026-03-14",
+        "active_users": 38194,
+        "contact_users": 11848
+      },
+      {
+        "day": "2026-03-15",
+        "active_users": 39190,
+        "contact_users": 12084
+      },
+      {
+        "day": "2026-03-16",
+        "active_users": 41217,
+        "contact_users": 13677
+      },
+      {
+        "day": "2026-03-17",
+        "active_users": 41238,
+        "contact_users": 13524
+      },
+      {
+        "day": "2026-03-18",
+        "active_users": 41089,
+        "contact_users": 13554
+      },
+      {
+        "day": "2026-03-19",
+        "active_users": 41168,
+        "contact_users": 13505
+      },
+      {
+        "day": "2026-03-20",
+        "active_users": 40397,
+        "contact_users": 13255
+      },
+      {
+        "day": "2026-03-21",
+        "active_users": 38961,
+        "contact_users": 12044
+      },
+      {
+        "day": "2026-03-22",
+        "active_users": 39949,
+        "contact_users": 12454
+      },
+      {
+        "day": "2026-03-23",
+        "active_users": 42502,
+        "contact_users": 14167
+      },
+      {
+        "day": "2026-03-24",
+        "active_users": 42689,
+        "contact_users": 14120
+      },
+      {
+        "day": "2026-03-25",
+        "active_users": 42527,
+        "contact_users": 14359
+      },
+      {
+        "day": "2026-03-26",
+        "active_users": 42162,
+        "contact_users": 13792
+      },
+      {
+        "day": "2026-03-27",
+        "active_users": 41844,
+        "contact_users": 13776
+      },
+      {
+        "day": "2026-03-28",
+        "active_users": 39897,
+        "contact_users": 12449
+      },
+      {
+        "day": "2026-03-29",
+        "active_users": 40971,
+        "contact_users": 12887
+      },
+      {
+        "day": "2026-03-30",
+        "active_users": 43795,
+        "contact_users": 14922
+      },
+      {
+        "day": "2026-03-31",
+        "active_users": 43714,
+        "contact_users": 14763
+      },
+      {
+        "day": "2026-04-01",
+        "active_users": 43665,
+        "contact_users": 14726
+      },
+      {
+        "day": "2026-04-02",
+        "active_users": 43860,
+        "contact_users": 14859
+      },
+      {
+        "day": "2026-04-03",
+        "active_users": 43516,
+        "contact_users": 14742
+      },
+      {
+        "day": "2026-04-04",
+        "active_users": 41780,
+        "contact_users": 13474
+      },
+      {
+        "day": "2026-04-05",
+        "active_users": 43017,
+        "contact_users": 13806
+      },
+      {
+        "day": "2026-04-06",
+        "active_users": 45931,
+        "contact_users": 16111
+      },
+      {
+        "day": "2026-04-07",
+        "active_users": 46307,
+        "contact_users": 16314
+      },
+      {
+        "day": "2026-04-08",
+        "active_users": 46569,
+        "contact_users": 16377
+      },
+      {
+        "day": "2026-04-09",
+        "active_users": 46331,
+        "contact_users": 16234
+      },
+      {
+        "day": "2026-04-10",
+        "active_users": 45930,
+        "contact_users": 15987
+      },
+      {
+        "day": "2026-04-11",
+        "active_users": 43425,
+        "contact_users": 14270
+      },
+      {
+        "day": "2026-04-12",
+        "active_users": 44258,
+        "contact_users": 13888
+      },
+      {
+        "day": "2026-04-13",
+        "active_users": 49494,
+        "contact_users": 17922
+      },
+      {
+        "day": "2026-04-14",
+        "active_users": 51352,
+        "contact_users": 19501
+      }
+    ]
+  },
+  "k": 200,
+  "max_categories": 3,
+  "validation": {
+    "history_start": "2026-03-18",
+    "cutoff": "2026-04-01",
+    "end_exclusive": "2026-04-08",
+    "history": {
+      "listings": 7333452,
+      "single_visitor": 5656780,
+      "missing_features": 0,
+      "regions": 85,
+      "categories": 52,
+      "user_item_pairs": 10970515,
+      "users": 74694,
+      "events": 17391361,
+      "median_items": 64.0,
+      "p90_items": 370.0,
+      "median_events": 98.0,
+      "median_categories": 5.0,
+      "median_regions": 7.0,
+      "mean_top_region_share": 0.6615411052630567,
+      "single_category_users": 12613
+    },
+    "target_users": 42926,
+    "target_pairs": 292253,
+    "users_without_history": 3076,
+    "users_with_new_targets": 40731,
+    "missing_target_features": 0,
+    "known_target_pairs": 101832,
+    "seen_by_user_pairs": 35665,
+    "oracle_recall@200": 0.3669810458151997,
+    "matches_primary_region": 155632,
+    "matches_top_categories": 225697,
+    "matches_local_interests": 126727,
+    "models": {
+      "global": {
+        "recall@200": 0.000347088482907529,
+        "hits": 68,
+        "hits_new_to_user": 55,
+        "recall_new_to_user@200": 0.00027409212566147946,
+        "users_with_hits": 67
+      },
+      "region": {
+        "recall@200": 0.003158330414833613,
+        "hits": 699,
+        "hits_new_to_user": 459,
+        "recall_new_to_user@200": 0.002353195369903566,
+        "users_with_hits": 594
+      },
+      "category": {
+        "recall@200": 0.0024425860746023543,
+        "hits": 662,
+        "hits_new_to_user": 518,
+        "recall_new_to_user@200": 0.0020177082408655107,
+        "users_with_hits": 519
+      },
+      "region_category": {
+        "recall@200": 0.01713131464155367,
+        "hits": 3992,
+        "hits_new_to_user": 2129,
+        "recall_new_to_user@200": 0.009491787288881472,
+        "users_with_hits": 2746
+      }
+    },
+    "paired_delta": 0.01678422615864614,
+    "paired_delta_95ci": [
+      0.01589192270559497,
+      0.01767652961169731
+    ],
+    "segments": {
+      "51–200": {
+        "users": 15491,
+        "global": 0.0002825254134937893,
+        "region_category": 0.018696650318848408
+      },
+      "1–10": {
+        "users": 3003,
+        "global": 0.000370888858311893,
+        "region_category": 0.029742591573566526
+      },
+      "201+": {
+        "users": 13368,
+        "global": 0.0003422149398995469,
+        "region_category": 0.009518592955634135
+      },
+      "0": {
+        "users": 3076,
+        "global": 0.0007521669379601759,
+        "region_category": 0.0007521669379601759
+      },
+      "11–50": {
+        "users": 7988,
+        "global": 0.0003155163967955736,
+        "region_category": 0.02840182568684893
+      }
+    }
+  },
+  "test": {
+    "history_start": "2026-03-25",
+    "cutoff": "2026-04-08",
+    "end_exclusive": "2026-04-15",
+    "history": {
+      "listings": 7495880,
+      "single_visitor": 5751696,
+      "missing_features": 0,
+      "regions": 85,
+      "categories": 52,
+      "user_item_pairs": 11309553,
+      "users": 77459,
+      "events": 18054301,
+      "median_items": 64.0,
+      "p90_items": 368.0,
+      "median_events": 100.0,
+      "median_categories": 5.0,
+      "median_regions": 7.0,
+      "mean_top_region_share": 0.6683770369463596,
+      "single_category_users": 13347
+    },
+    "target_users": 48093,
+    "target_pairs": 320186,
+    "users_without_history": 4663,
+    "users_with_new_targets": 45659,
+    "missing_target_features": 11,
+    "known_target_pairs": 116724,
+    "seen_by_user_pairs": 39127,
+    "oracle_recall@200": 0.38319860005473694,
+    "matches_primary_region": 167516,
+    "matches_top_categories": 244284,
+    "matches_local_interests": 137687,
+    "models": {
+      "global": {
+        "recall@200": 0.0006915159993040166,
+        "hits": 186,
+        "hits_new_to_user": 156,
+        "recall_new_to_user@200": 0.0006658400830265583,
+        "users_with_hits": 170
+      },
+      "region": {
+        "recall@200": 0.0031821615995196915,
+        "hits": 815,
+        "hits_new_to_user": 546,
+        "recall_new_to_user@200": 0.002538017570118496,
+        "users_with_hits": 706
+      },
+      "category": {
+        "recall@200": 0.002593119127998528,
+        "hits": 814,
+        "hits_new_to_user": 670,
+        "recall_new_to_user@200": 0.0023517971491930543,
+        "users_with_hits": 636
+      },
+      "region_category": {
+        "recall@200": 0.017365948926496524,
+        "hits": 4452,
+        "hits_new_to_user": 2450,
+        "recall_new_to_user@200": 0.010421189658474439,
+        "users_with_hits": 3114
+      }
+    },
+    "paired_delta": 0.016674432927192506,
+    "paired_delta_95ci": [
+      0.015827204579313848,
+      0.017521661275071165
+    ],
+    "segments": {
+      "51–200": {
+        "users": 16755,
+        "global": 0.0006725032132193065,
+        "region_category": 0.01957973611205505
+      },
+      "11–50": {
+        "users": 9156,
+        "global": 0.0006406289575994259,
+        "region_category": 0.02934573298871888
+      },
+      "201+": {
+        "users": 13975,
+        "global": 0.0005225616275476145,
+        "region_category": 0.00906644301453812
+      },
+      "1–10": {
+        "users": 3544,
+        "global": 0.0010206408774782304,
+        "region_category": 0.030057926615445013
+      },
+      "0": {
+        "users": 4663,
+        "global": 0.0011159637286076534,
+        "region_category": 0.0011159637286076534
+      }
+    }
+  }
+}

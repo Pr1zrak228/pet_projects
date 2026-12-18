@@ -1,0 +1,2497 @@
+{
+  "k": 200,
+  "history_source": "Most recent distinct items within 14 days",
+  "source_order": [
+    "recent",
+    "als",
+    "item2vec",
+    "item2vec_novel",
+    "region"
+  ],
+  "selection": "Per history segment on April 1–7 only; ties favor fewer reserved slots",
+  "policies": {
+    "hybrid": {
+      "0": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "1–10": {
+        "recent": 10,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "11–50": {
+        "recent": 50,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "51–200": {
+        "recent": 200,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "201+": {
+        "recent": 200,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      }
+    },
+    "hybrid_without_item2vec": {
+      "0": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "1–10": {
+        "recent": 10,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "11–50": {
+        "recent": 50,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "51–200": {
+        "recent": 200,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "201+": {
+        "recent": 200,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      }
+    },
+    "hybrid_without_recent": {
+      "0": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "1–10": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 25,
+        "item2vec_novel": 0
+      },
+      "11–50": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 25,
+        "item2vec_novel": 0
+      },
+      "51–200": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 25,
+        "item2vec_novel": 0
+      },
+      "201+": {
+        "recent": 0,
+        "als": 100,
+        "item2vec": 25,
+        "item2vec_novel": 0
+      }
+    },
+    "hybrid_als_region_only": {
+      "0": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "1–10": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "11–50": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "51–200": {
+        "recent": 0,
+        "als": 25,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "201+": {
+        "recent": 0,
+        "als": 150,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      }
+    },
+    "hybrid_for_novelty": {
+      "0": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "1–10": {
+        "recent": 0,
+        "als": 0,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "11–50": {
+        "recent": 0,
+        "als": 25,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "51–200": {
+        "recent": 0,
+        "als": 25,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      },
+      "201+": {
+        "recent": 0,
+        "als": 100,
+        "item2vec": 0,
+        "item2vec_novel": 0
+      }
+    }
+  },
+  "validation_grid": {
+    "0": [
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.0007521669379601759,
+        "hits": 7,
+        "hits_new_to_user": 7,
+        "recall_new_to_user@200": 0.0007521669379601759,
+        "users_with_hits": 7
+      }
+    ],
+    "1–10": [
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.029742591573566526,
+        "hits": 355,
+        "hits_new_to_user": 296,
+        "recall_new_to_user@200": 0.02286972134035703,
+        "users_with_hits": 233
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 200,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.010813596504595473,
+        "hits": 192,
+        "hits_new_to_user": 177,
+        "recall_new_to_user@200": 0.011001727594353843,
+        "users_with_hits": 98
+      },
+      {
+        "quotas": {
+          "recent": 200,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08768421696227642,
+        "hits": 731,
+        "hits_new_to_user": 292,
+        "recall_new_to_user@200": 0.02243371012548629,
+        "users_with_hits": 523
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 200,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.022312194242125674,
+        "hits": 160,
+        "hits_new_to_user": 3,
+        "recall_new_to_user@200": 0.00013618451553082985,
+        "users_with_hits": 146
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 25,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.029073953438979706,
+        "hits": 356,
+        "hits_new_to_user": 299,
+        "recall_new_to_user@200": 0.022285516355159386,
+        "users_with_hits": 232
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.02858610688809134,
+        "hits": 349,
+        "hits_new_to_user": 295,
+        "recall_new_to_user@200": 0.02202444301588618,
+        "users_with_hits": 229
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.024380921904015418,
+        "hits": 329,
+        "hits_new_to_user": 285,
+        "recall_new_to_user@200": 0.019853057555090724,
+        "users_with_hits": 204
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 150,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.018939851094654365,
+        "hits": 277,
+        "hits_new_to_user": 243,
+        "recall_new_to_user@200": 0.016584067615548002,
+        "users_with_hits": 170
+      },
+      {
+        "quotas": {
+          "recent": 10,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08768421696227642,
+        "hits": 731,
+        "hits_new_to_user": 292,
+        "recall_new_to_user@200": 0.02243371012548629,
+        "users_with_hits": 523
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08768421696227642,
+        "hits": 731,
+        "hits_new_to_user": 292,
+        "recall_new_to_user@200": 0.02243371012548629,
+        "users_with_hits": 523
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08768421696227642,
+        "hits": 731,
+        "hits_new_to_user": 292,
+        "recall_new_to_user@200": 0.02243371012548629,
+        "users_with_hits": 523
+      },
+      {
+        "quotas": {
+          "recent": 100,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08768421696227642,
+        "hits": 731,
+        "hits_new_to_user": 292,
+        "recall_new_to_user@200": 0.02243371012548629,
+        "users_with_hits": 523
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.04325179883113069,
+        "hits": 442,
+        "hits_new_to_user": 271,
+        "recall_new_to_user@200": 0.020439864325223628,
+        "users_with_hits": 321
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 50,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.04188862385918323,
+        "hits": 417,
+        "hits_new_to_user": 248,
+        "recall_new_to_user@200": 0.01912208218644828,
+        "users_with_hits": 308
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 25
+        },
+        "recall@200": 0.02725264466645142,
+        "hits": 326,
+        "hits_new_to_user": 271,
+        "recall_new_to_user@200": 0.020439864325223628,
+        "users_with_hits": 218
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 25,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.0873591505998328,
+        "hits": 734,
+        "hits_new_to_user": 295,
+        "recall_new_to_user@200": 0.02204212275293407,
+        "users_with_hits": 523
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08667103273066071,
+        "hits": 725,
+        "hits_new_to_user": 286,
+        "recall_new_to_user@200": 0.0213046381017212,
+        "users_with_hits": 518
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.0849886402185585,
+        "hits": 720,
+        "hits_new_to_user": 281,
+        "recall_new_to_user@200": 0.019659185594876623,
+        "users_with_hits": 507
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08667103273066071,
+        "hits": 725,
+        "hits_new_to_user": 286,
+        "recall_new_to_user@200": 0.0213046381017212,
+        "users_with_hits": 518
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.0849886402185585,
+        "hits": 720,
+        "hits_new_to_user": 281,
+        "recall_new_to_user@200": 0.019659185594876623,
+        "users_with_hits": 507
+      },
+      {
+        "quotas": {
+          "recent": 100,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.0849886402185585,
+        "hits": 720,
+        "hits_new_to_user": 281,
+        "recall_new_to_user@200": 0.019659185594876623,
+        "users_with_hits": 507
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 150,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08194409605738708,
+        "hits": 677,
+        "hits_new_to_user": 238,
+        "recall_new_to_user@200": 0.016369166518345097,
+        "users_with_hits": 483
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 50,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.04263658127751098,
+        "hits": 440,
+        "hits_new_to_user": 274,
+        "recall_new_to_user@200": 0.020546829183067973,
+        "users_with_hits": 316
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 100,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.0388319692009075,
+        "hits": 422,
+        "hits_new_to_user": 258,
+        "recall_new_to_user@200": 0.01760074368226634,
+        "users_with_hits": 293
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08558708844781006,
+        "hits": 711,
+        "hits_new_to_user": 272,
+        "recall_new_to_user@200": 0.020164353522428194,
+        "users_with_hits": 514
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 25
+        },
+        "recall@200": 0.08558708844781006,
+        "hits": 711,
+        "hits_new_to_user": 272,
+        "recall_new_to_user@200": 0.020164353522428194,
+        "users_with_hits": 514
+      }
+    ],
+    "11–50": [
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.02840182568684893,
+        "hits": 934,
+        "hits_new_to_user": 589,
+        "recall_new_to_user@200": 0.01700421611381154,
+        "users_with_hits": 630
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 200,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.012127337501231778,
+        "hits": 494,
+        "hits_new_to_user": 407,
+        "recall_new_to_user@200": 0.010048086142813353,
+        "users_with_hits": 322
+      },
+      {
+        "quotas": {
+          "recent": 200,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.13308765923348662,
+        "hits": 3487,
+        "hits_new_to_user": 538,
+        "recall_new_to_user@200": 0.015958703583465197,
+        "users_with_hits": 2177
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 200,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.02004086831758777,
+        "hits": 462,
+        "hits_new_to_user": 0,
+        "recall_new_to_user@200": 0.0,
+        "users_with_hits": 406
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 25,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.028316043946683633,
+        "hits": 931,
+        "hits_new_to_user": 600,
+        "recall_new_to_user@200": 0.017157615631705328,
+        "users_with_hits": 635
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.027452333338843286,
+        "hits": 912,
+        "hits_new_to_user": 598,
+        "recall_new_to_user@200": 0.016969553168348705,
+        "users_with_hits": 627
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.023741141930724016,
+        "hits": 822,
+        "hits_new_to_user": 562,
+        "recall_new_to_user@200": 0.015246961806634545,
+        "users_with_hits": 560
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 150,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.019469946204877225,
+        "hits": 700,
+        "hits_new_to_user": 517,
+        "recall_new_to_user@200": 0.013940701387655855,
+        "users_with_hits": 483
+      },
+      {
+        "quotas": {
+          "recent": 10,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.09207319764888548,
+        "hits": 2416,
+        "hits_new_to_user": 577,
+        "recall_new_to_user@200": 0.016784631854691947,
+        "users_with_hits": 1655
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.12217228776646322,
+        "hits": 3196,
+        "hits_new_to_user": 551,
+        "recall_new_to_user@200": 0.016267066507366132,
+        "users_with_hits": 2044
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.13308765923348662,
+        "hits": 3487,
+        "hits_new_to_user": 538,
+        "recall_new_to_user@200": 0.015958703583465197,
+        "users_with_hits": 2177
+      },
+      {
+        "quotas": {
+          "recent": 100,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.13308765923348662,
+        "hits": 3487,
+        "hits_new_to_user": 538,
+        "recall_new_to_user@200": 0.015958703583465197,
+        "users_with_hits": 2177
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.04023437506564088,
+        "hits": 1173,
+        "hits_new_to_user": 534,
+        "recall_new_to_user@200": 0.01567940283509803,
+        "users_with_hits": 843
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 50,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.03889739117191233,
+        "hits": 1117,
+        "hits_new_to_user": 479,
+        "recall_new_to_user@200": 0.014041671493645984,
+        "users_with_hits": 818
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 25
+        },
+        "recall@200": 0.026610839634685933,
+        "hits": 858,
+        "hits_new_to_user": 533,
+        "recall_new_to_user@200": 0.01566824710105073,
+        "users_with_hits": 590
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 25,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.12237327697167084,
+        "hits": 3209,
+        "hits_new_to_user": 564,
+        "recall_new_to_user@200": 0.016425619673485856,
+        "users_with_hits": 2058
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.12208634108878039,
+        "hits": 3208,
+        "hits_new_to_user": 564,
+        "recall_new_to_user@200": 0.01588420468582386,
+        "users_with_hits": 2059
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.12023910309705624,
+        "hits": 3150,
+        "hits_new_to_user": 518,
+        "recall_new_to_user@200": 0.014200480519362483,
+        "users_with_hits": 2027
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.13268088703592337,
+        "hits": 3498,
+        "hits_new_to_user": 549,
+        "recall_new_to_user@200": 0.015268618279072794,
+        "users_with_hits": 2188
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.1315927908538274,
+        "hits": 3458,
+        "hits_new_to_user": 509,
+        "recall_new_to_user@200": 0.013969916182963041,
+        "users_with_hits": 2165
+      },
+      {
+        "quotas": {
+          "recent": 100,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.1315927908538274,
+        "hits": 3458,
+        "hits_new_to_user": 509,
+        "recall_new_to_user@200": 0.013969916182963041,
+        "users_with_hits": 2165
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 150,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.11840288720488294,
+        "hits": 3085,
+        "hits_new_to_user": 468,
+        "recall_new_to_user@200": 0.012647911950076631,
+        "users_with_hits": 1997
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 50,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.03912320726596322,
+        "hits": 1160,
+        "hits_new_to_user": 552,
+        "recall_new_to_user@200": 0.015557084238221485,
+        "users_with_hits": 844
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 100,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.03486732527243714,
+        "hits": 1056,
+        "hits_new_to_user": 509,
+        "recall_new_to_user@200": 0.013916645045354555,
+        "users_with_hits": 775
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.12047433870325856,
+        "hits": 3149,
+        "hits_new_to_user": 508,
+        "recall_new_to_user@200": 0.014092113878641004,
+        "users_with_hits": 2029
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 25
+        },
+        "recall@200": 0.1204704265850813,
+        "hits": 3148,
+        "hits_new_to_user": 508,
+        "recall_new_to_user@200": 0.014092113878641004,
+        "users_with_hits": 2029
+      }
+    ],
+    "51–200": [
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.018696650318848408,
+        "hits": 1618,
+        "hits_new_to_user": 821,
+        "recall_new_to_user@200": 0.009774302674549063,
+        "users_with_hits": 1111
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 200,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.010092517500810258,
+        "hits": 1359,
+        "hits_new_to_user": 699,
+        "recall_new_to_user@200": 0.0067339384408862035,
+        "users_with_hits": 684
+      },
+      {
+        "quotas": {
+          "recent": 200,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.1587229775837578,
+        "hits": 11390,
+        "hits_new_to_user": 487,
+        "recall_new_to_user@200": 0.006336231446418001,
+        "users_with_hits": 5892
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 200,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.01242911194414756,
+        "hits": 795,
+        "hits_new_to_user": 1,
+        "recall_new_to_user@200": 3.436662313561069e-05,
+        "users_with_hits": 672
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 25,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.01904759403343237,
+        "hits": 1701,
+        "hits_new_to_user": 855,
+        "recall_new_to_user@200": 0.010231614492323779,
+        "users_with_hits": 1152
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.018597537282383402,
+        "hits": 1742,
+        "hits_new_to_user": 875,
+        "recall_new_to_user@200": 0.010202773918680881,
+        "users_with_hits": 1129
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.017245603732315862,
+        "hits": 1759,
+        "hits_new_to_user": 859,
+        "recall_new_to_user@200": 0.010009543965018079,
+        "users_with_hits": 1074
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 150,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.014129775894689563,
+        "hits": 1596,
+        "hits_new_to_user": 795,
+        "recall_new_to_user@200": 0.00861794821244895,
+        "users_with_hits": 921
+      },
+      {
+        "quotas": {
+          "recent": 10,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.06469053615209429,
+        "hits": 4423,
+        "hits_new_to_user": 802,
+        "recall_new_to_user@200": 0.009504561824016074,
+        "users_with_hits": 3071
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.09852270785104812,
+        "hits": 6682,
+        "hits_new_to_user": 756,
+        "recall_new_to_user@200": 0.009185755851860586,
+        "users_with_hits": 4208
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.125988303322356,
+        "hits": 8810,
+        "hits_new_to_user": 688,
+        "recall_new_to_user@200": 0.008413221094248668,
+        "users_with_hits": 5012
+      },
+      {
+        "quotas": {
+          "recent": 100,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.15090822881425678,
+        "hits": 10731,
+        "hits_new_to_user": 586,
+        "recall_new_to_user@200": 0.007413134895592051,
+        "users_with_hits": 5700
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.026372254581902965,
+        "hits": 2067,
+        "hits_new_to_user": 745,
+        "recall_new_to_user@200": 0.009040610431128289,
+        "users_with_hits": 1493
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 50,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.024997203425142524,
+        "hits": 1945,
+        "hits_new_to_user": 665,
+        "recall_new_to_user@200": 0.008072804795690917,
+        "users_with_hits": 1426
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 25
+        },
+        "recall@200": 0.017285084673728662,
+        "hits": 1479,
+        "hits_new_to_user": 745,
+        "recall_new_to_user@200": 0.009040610431128289,
+        "users_with_hits": 1045
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 25,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.09858477330325122,
+        "hits": 6739,
+        "hits_new_to_user": 791,
+        "recall_new_to_user@200": 0.009527455091449899,
+        "users_with_hits": 4211
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.09849354714820815,
+        "hits": 6779,
+        "hits_new_to_user": 804,
+        "recall_new_to_user@200": 0.009545398637413065,
+        "users_with_hits": 4203
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.09744942964979623,
+        "hits": 6791,
+        "hits_new_to_user": 786,
+        "recall_new_to_user@200": 0.009007828199313653,
+        "users_with_hits": 4162
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.12642025405237342,
+        "hits": 8931,
+        "hits_new_to_user": 754,
+        "recall_new_to_user@200": 0.00907133847623437,
+        "users_with_hits": 5029
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.12495376040745478,
+        "hits": 8883,
+        "hits_new_to_user": 693,
+        "recall_new_to_user@200": 0.007770526849292841,
+        "users_with_hits": 4980
+      },
+      {
+        "quotas": {
+          "recent": 100,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.14942615978038848,
+        "hits": 10703,
+        "hits_new_to_user": 545,
+        "recall_new_to_user@200": 0.005861025435267206,
+        "users_with_hits": 5660
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 150,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.09506940833530886,
+        "hits": 6642,
+        "hits_new_to_user": 702,
+        "recall_new_to_user@200": 0.007548181459880083,
+        "users_with_hits": 4069
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 50,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.02589385800090184,
+        "hits": 2128,
+        "hits_new_to_user": 790,
+        "recall_new_to_user@200": 0.009444728198661066,
+        "users_with_hits": 1482
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 100,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.024218247767491465,
+        "hits": 2134,
+        "hits_new_to_user": 777,
+        "recall_new_to_user@200": 0.008856492319577195,
+        "users_with_hits": 1409
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.09754072050484139,
+        "hits": 6683,
+        "hits_new_to_user": 738,
+        "recall_new_to_user@200": 0.008935934209962002,
+        "users_with_hits": 4162
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 25
+        },
+        "recall@200": 0.09750490180472196,
+        "hits": 6672,
+        "hits_new_to_user": 738,
+        "recall_new_to_user@200": 0.008935934209962002,
+        "users_with_hits": 4160
+      }
+    ],
+    "201+": [
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.009518592955634135,
+        "hits": 1078,
+        "hits_new_to_user": 416,
+        "recall_new_to_user@200": 0.0038632586210981534,
+        "users_with_hits": 765
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 200,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.021747196579768414,
+        "hits": 4981,
+        "hits_new_to_user": 503,
+        "recall_new_to_user@200": 0.0036172045938381784,
+        "users_with_hits": 1970
+      },
+      {
+        "quotas": {
+          "recent": 200,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.14444507795128844,
+        "hits": 14804,
+        "hits_new_to_user": 0,
+        "recall_new_to_user@200": 0.0,
+        "users_with_hits": 6620
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 200,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.006742186015971111,
+        "hits": 539,
+        "hits_new_to_user": 3,
+        "recall_new_to_user@200": 4.493207941483804e-05,
+        "users_with_hits": 517
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 25,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.015824591233519612,
+        "hits": 2363,
+        "hits_new_to_user": 453,
+        "recall_new_to_user@200": 0.004282261383949904,
+        "users_with_hits": 1503
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.018659278949698394,
+        "hits": 3120,
+        "hits_new_to_user": 481,
+        "recall_new_to_user@200": 0.004279356231866312,
+        "users_with_hits": 1715
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.021085292328620022,
+        "hits": 4012,
+        "hits_new_to_user": 511,
+        "recall_new_to_user@200": 0.004417342761057438,
+        "users_with_hits": 1874
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 150,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.021890866249324188,
+        "hits": 4614,
+        "hits_new_to_user": 523,
+        "recall_new_to_user@200": 0.004076763336697104,
+        "users_with_hits": 1966
+      },
+      {
+        "quotas": {
+          "recent": 10,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.03796707844797168,
+        "hits": 3407,
+        "hits_new_to_user": 402,
+        "recall_new_to_user@200": 0.0037836621289594847,
+        "users_with_hits": 2524
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.061369838172801325,
+        "hits": 5509,
+        "hits_new_to_user": 379,
+        "recall_new_to_user@200": 0.0036490499243577714,
+        "users_with_hits": 3630
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.08549067097485946,
+        "hits": 8003,
+        "hits_new_to_user": 349,
+        "recall_new_to_user@200": 0.003276103193918279,
+        "users_with_hits": 4698
+      },
+      {
+        "quotas": {
+          "recent": 100,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.11381701207432274,
+        "hits": 11132,
+        "hits_new_to_user": 257,
+        "recall_new_to_user@200": 0.002591410831488556,
+        "users_with_hits": 5710
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.014117808655805327,
+        "hits": 1377,
+        "hits_new_to_user": 379,
+        "recall_new_to_user@200": 0.0036490499243577714,
+        "users_with_hits": 1067
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 50,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.013561868199160453,
+        "hits": 1301,
+        "hits_new_to_user": 347,
+        "recall_new_to_user@200": 0.0032725346522885796,
+        "users_with_hits": 1027
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 0,
+          "item2vec": 0,
+          "item2vec_novel": 25
+        },
+        "recall@200": 0.008882149994081627,
+        "hits": 977,
+        "hits_new_to_user": 379,
+        "recall_new_to_user@200": 0.0036490499243577714,
+        "users_with_hits": 712
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 25,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.06573607340180934,
+        "hits": 6517,
+        "hits_new_to_user": 422,
+        "recall_new_to_user@200": 0.003893439572792711,
+        "users_with_hits": 3985
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.06795653743460126,
+        "hits": 7116,
+        "hits_new_to_user": 432,
+        "recall_new_to_user@200": 0.00391228973060151,
+        "users_with_hits": 4090
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.06957405930095353,
+        "hits": 7875,
+        "hits_new_to_user": 470,
+        "recall_new_to_user@200": 0.0038778258718127254,
+        "users_with_hits": 4178
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.0913268330939378,
+        "hits": 9402,
+        "hits_new_to_user": 395,
+        "recall_new_to_user@200": 0.0036170764810076607,
+        "users_with_hits": 4993
+      },
+      {
+        "quotas": {
+          "recent": 50,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.09236282541362287,
+        "hits": 10061,
+        "hits_new_to_user": 429,
+        "recall_new_to_user@200": 0.003472323854602707,
+        "users_with_hits": 5042
+      },
+      {
+        "quotas": {
+          "recent": 100,
+          "als": 100,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.1183780849608906,
+        "hits": 12783,
+        "hits_new_to_user": 326,
+        "recall_new_to_user@200": 0.00233725925729379,
+        "users_with_hits": 5885
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 150,
+          "item2vec": 0,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.0700128433646901,
+        "hits": 8388,
+        "hits_new_to_user": 483,
+        "recall_new_to_user@200": 0.003692108434636539,
+        "users_with_hits": 4221
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 50,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.022633361745359834,
+        "hits": 3343,
+        "hits_new_to_user": 427,
+        "recall_new_to_user@200": 0.003888350191813375,
+        "users_with_hits": 1931
+      },
+      {
+        "quotas": {
+          "recent": 0,
+          "als": 100,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.02483237698471075,
+        "hits": 4248,
+        "hits_new_to_user": 467,
+        "recall_new_to_user@200": 0.003873349131035199,
+        "users_with_hits": 2087
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 25,
+          "item2vec_novel": 0
+        },
+        "recall@200": 0.06705112819919362,
+        "hits": 7022,
+        "hits_new_to_user": 390,
+        "recall_new_to_user@200": 0.0035821438417193044,
+        "users_with_hits": 4050
+      },
+      {
+        "quotas": {
+          "recent": 25,
+          "als": 50,
+          "item2vec": 0,
+          "item2vec_novel": 25
+        },
+        "recall@200": 0.06704685779106988,
+        "hits": 7019,
+        "hits_new_to_user": 390,
+        "recall_new_to_user@200": 0.0035821438417193044,
+        "users_with_hits": 4050
+      }
+    ]
+  },
+  "validation": {
+    "cutoff": "2026-04-01",
+    "users": 42926,
+    "target_pairs": 292253,
+    "users_with_new_targets": 40731,
+    "models": {
+      "item2vec": {
+        "recall@200": 0.0119291934193601,
+        "hits": 1963,
+        "hits_new_to_user": 14,
+        "recall_new_to_user@200": 9.277124306217626e-05,
+        "users_with_hits": 1748
+      },
+      "item2vec_novel_only": {
+        "recall@200": 8.791338654387145e-05,
+        "hits": 14,
+        "hits_new_to_user": 14,
+        "recall_new_to_user@200": 9.277124306217626e-05,
+        "users_with_hits": 14
+      },
+      "global": {
+        "recall@200": 0.000347088482907529,
+        "hits": 68,
+        "hits_new_to_user": 55,
+        "recall_new_to_user@200": 0.00027409212566147946,
+        "users_with_hits": 67
+      },
+      "region": {
+        "recall@200": 0.003158330414833613,
+        "hits": 699,
+        "hits_new_to_user": 459,
+        "recall_new_to_user@200": 0.002353195369903566,
+        "users_with_hits": 594
+      },
+      "category": {
+        "recall@200": 0.0024425860746023543,
+        "hits": 662,
+        "hits_new_to_user": 518,
+        "recall_new_to_user@200": 0.0020177082408655107,
+        "users_with_hits": 519
+      },
+      "region_category": {
+        "recall@200": 0.01713131464155367,
+        "hits": 3992,
+        "hits_new_to_user": 2129,
+        "recall_new_to_user@200": 0.009491787288881472,
+        "users_with_hits": 2746
+      },
+      "als": {
+        "recall@200": 0.01348180077919445,
+        "hits": 7033,
+        "hits_new_to_user": 1793,
+        "recall_new_to_user@200": 0.0062149576131980905,
+        "users_with_hits": 3081
+      },
+      "als_history_rule": {
+        "recall@200": 0.02093954213182593,
+        "hits": 7895,
+        "hits_new_to_user": 2216,
+        "recall_new_to_user@200": 0.009414704737806437,
+        "users_with_hits": 3951
+      },
+      "hybrid": {
+        "recall@200": 0.13321653633692374,
+        "hits": 30419,
+        "hits_new_to_user": 1324,
+        "recall_new_to_user@200": 0.006830923937651533,
+        "users_with_hits": 15219
+      },
+      "hybrid_without_item2vec": {
+        "recall@200": 0.13321653633692374,
+        "hits": 30419,
+        "hits_new_to_user": 1324,
+        "recall_new_to_user@200": 0.006830923937651533,
+        "users_with_hits": 15219
+      },
+      "hybrid_without_recent": {
+        "recall@200": 0.027817239357854504,
+        "hits": 7937,
+        "hits_new_to_user": 2024,
+        "recall_new_to_user@200": 0.008818335679290603,
+        "users_with_hits": 4751
+      },
+      "hybrid_als_region_only": {
+        "recall@200": 0.021110931155383723,
+        "hits": 7611,
+        "hits_new_to_user": 2270,
+        "recall_new_to_user@200": 0.009722023467905974,
+        "users_with_hits": 3988
+      },
+      "hybrid_for_novelty": {
+        "recall@200": 0.020844096679485346,
+        "hits": 7006,
+        "hits_new_to_user": 2269,
+        "recall_new_to_user@200": 0.00985685167869148,
+        "users_with_hits": 3901
+      },
+      "recent_with_region_fallback": {
+        "recall@200": 0.13321653633692374,
+        "hits": 30419,
+        "hits_new_to_user": 1324,
+        "recall_new_to_user@200": 0.006830923937651533,
+        "users_with_hits": 15219
+      }
+    },
+    "segments": {
+      "51–200": {
+        "users": 15491,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.1587229775837578,
+            "hits": 11390,
+            "hits_new_to_user": 487,
+            "recall_new_to_user@200": 0.006336231446418001,
+            "users_with_hits": 5892
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.1587229775837578,
+            "hits": 11390,
+            "hits_new_to_user": 487,
+            "recall_new_to_user@200": 0.006336231446418001,
+            "users_with_hits": 5892
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.026372254581902965,
+            "hits": 2067,
+            "hits_new_to_user": 745,
+            "recall_new_to_user@200": 0.009040610431128289,
+            "users_with_hits": 1493
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.01904759403343237,
+            "hits": 1701,
+            "hits_new_to_user": 855,
+            "recall_new_to_user@200": 0.010231614492323779,
+            "users_with_hits": 1152
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.01904759403343237,
+            "hits": 1701,
+            "hits_new_to_user": 855,
+            "recall_new_to_user@200": 0.010231614492323779,
+            "users_with_hits": 1152
+          },
+          "region_category": {
+            "recall@200": 0.018696650318848408,
+            "hits": 1618,
+            "hits_new_to_user": 821,
+            "recall_new_to_user@200": 0.009774302674549063,
+            "users_with_hits": 1111
+          },
+          "als": {
+            "recall@200": 0.010092517500810258,
+            "hits": 1359,
+            "hits_new_to_user": 699,
+            "recall_new_to_user@200": 0.0067339384408862035,
+            "users_with_hits": 684
+          },
+          "als_history_rule": {
+            "recall@200": 0.018696650318848408,
+            "hits": 1618,
+            "hits_new_to_user": 821,
+            "recall_new_to_user@200": 0.009774302674549063,
+            "users_with_hits": 1111
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.1587229775837578,
+            "hits": 11390,
+            "hits_new_to_user": 487,
+            "recall_new_to_user@200": 0.006336231446418001,
+            "users_with_hits": 5892
+          }
+        }
+      },
+      "1–10": {
+        "users": 3003,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.08768421696227642,
+            "hits": 731,
+            "hits_new_to_user": 292,
+            "recall_new_to_user@200": 0.02243371012548629,
+            "users_with_hits": 523
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.08768421696227642,
+            "hits": 731,
+            "hits_new_to_user": 292,
+            "recall_new_to_user@200": 0.02243371012548629,
+            "users_with_hits": 523
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.04325179883113069,
+            "hits": 442,
+            "hits_new_to_user": 271,
+            "recall_new_to_user@200": 0.020439864325223628,
+            "users_with_hits": 321
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.029742591573566526,
+            "hits": 355,
+            "hits_new_to_user": 296,
+            "recall_new_to_user@200": 0.02286972134035703,
+            "users_with_hits": 233
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.029742591573566526,
+            "hits": 355,
+            "hits_new_to_user": 296,
+            "recall_new_to_user@200": 0.02286972134035703,
+            "users_with_hits": 233
+          },
+          "region_category": {
+            "recall@200": 0.029742591573566526,
+            "hits": 355,
+            "hits_new_to_user": 296,
+            "recall_new_to_user@200": 0.02286972134035703,
+            "users_with_hits": 233
+          },
+          "als": {
+            "recall@200": 0.010813596504595473,
+            "hits": 192,
+            "hits_new_to_user": 177,
+            "recall_new_to_user@200": 0.011001727594353843,
+            "users_with_hits": 98
+          },
+          "als_history_rule": {
+            "recall@200": 0.029742591573566526,
+            "hits": 355,
+            "hits_new_to_user": 296,
+            "recall_new_to_user@200": 0.02286972134035703,
+            "users_with_hits": 233
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.08768421696227642,
+            "hits": 731,
+            "hits_new_to_user": 292,
+            "recall_new_to_user@200": 0.02243371012548629,
+            "users_with_hits": 523
+          }
+        }
+      },
+      "201+": {
+        "users": 13368,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.14444507795128844,
+            "hits": 14804,
+            "hits_new_to_user": 0,
+            "recall_new_to_user@200": 0.0,
+            "users_with_hits": 6620
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.14444507795128844,
+            "hits": 14804,
+            "hits_new_to_user": 0,
+            "recall_new_to_user@200": 0.0,
+            "users_with_hits": 6620
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.02483237698471075,
+            "hits": 4248,
+            "hits_new_to_user": 467,
+            "recall_new_to_user@200": 0.003873349131035199,
+            "users_with_hits": 2087
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.021890866249324188,
+            "hits": 4614,
+            "hits_new_to_user": 523,
+            "recall_new_to_user@200": 0.004076763336697104,
+            "users_with_hits": 1966
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.021085292328620022,
+            "hits": 4012,
+            "hits_new_to_user": 511,
+            "recall_new_to_user@200": 0.004417342761057438,
+            "users_with_hits": 1874
+          },
+          "region_category": {
+            "recall@200": 0.009518592955634135,
+            "hits": 1078,
+            "hits_new_to_user": 416,
+            "recall_new_to_user@200": 0.0038632586210981534,
+            "users_with_hits": 765
+          },
+          "als": {
+            "recall@200": 0.021747196579768414,
+            "hits": 4981,
+            "hits_new_to_user": 503,
+            "recall_new_to_user@200": 0.0036172045938381784,
+            "users_with_hits": 1970
+          },
+          "als_history_rule": {
+            "recall@200": 0.021747196579768414,
+            "hits": 4981,
+            "hits_new_to_user": 503,
+            "recall_new_to_user@200": 0.0036172045938381784,
+            "users_with_hits": 1970
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.14444507795128844,
+            "hits": 14804,
+            "hits_new_to_user": 0,
+            "recall_new_to_user@200": 0.0,
+            "users_with_hits": 6620
+          }
+        }
+      },
+      "0": {
+        "users": 3076,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "region_category": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "als": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "als_history_rule": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.0007521669379601759,
+            "hits": 7,
+            "hits_new_to_user": 7,
+            "recall_new_to_user@200": 0.0007521669379601759,
+            "users_with_hits": 7
+          }
+        }
+      },
+      "11–50": {
+        "users": 7988,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.13308765923348662,
+            "hits": 3487,
+            "hits_new_to_user": 538,
+            "recall_new_to_user@200": 0.015958703583465197,
+            "users_with_hits": 2177
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.13308765923348662,
+            "hits": 3487,
+            "hits_new_to_user": 538,
+            "recall_new_to_user@200": 0.015958703583465197,
+            "users_with_hits": 2177
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.04023437506564088,
+            "hits": 1173,
+            "hits_new_to_user": 534,
+            "recall_new_to_user@200": 0.01567940283509803,
+            "users_with_hits": 843
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.02840182568684893,
+            "hits": 934,
+            "hits_new_to_user": 589,
+            "recall_new_to_user@200": 0.01700421611381154,
+            "users_with_hits": 630
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.028316043946683633,
+            "hits": 931,
+            "hits_new_to_user": 600,
+            "recall_new_to_user@200": 0.017157615631705328,
+            "users_with_hits": 635
+          },
+          "region_category": {
+            "recall@200": 0.02840182568684893,
+            "hits": 934,
+            "hits_new_to_user": 589,
+            "recall_new_to_user@200": 0.01700421611381154,
+            "users_with_hits": 630
+          },
+          "als": {
+            "recall@200": 0.012127337501231778,
+            "hits": 494,
+            "hits_new_to_user": 407,
+            "recall_new_to_user@200": 0.010048086142813353,
+            "users_with_hits": 322
+          },
+          "als_history_rule": {
+            "recall@200": 0.02840182568684893,
+            "hits": 934,
+            "hits_new_to_user": 589,
+            "recall_new_to_user@200": 0.01700421611381154,
+            "users_with_hits": 630
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.13308765923348662,
+            "hits": 3487,
+            "hits_new_to_user": 538,
+            "recall_new_to_user@200": 0.015958703583465197,
+            "users_with_hits": 2177
+          }
+        }
+      }
+    },
+    "hybrid_vs_prior_hybrid": {
+      "delta": 0.11227699420509782,
+      "ci95": [
+        0.10996560123461531,
+        0.11458838717558033
+      ],
+      "better": 13098,
+      "worse": 732,
+      "equal": 29096
+    },
+    "hybrid_novelty_vs_prior_hybrid": {
+      "delta": 0.00044214694088504363,
+      "ci95": [
+        0.00014696847769907738,
+        0.0007373254040710099
+      ],
+      "better": 275,
+      "worse": 234,
+      "equal": 40222
+    },
+    "source_union_oracle": {
+      "mean_candidates": 658.7809952010437,
+      "recall@200": 0.14073940303408386,
+      "recall_new_to_user@200": 0.013514969474366511
+    }
+  },
+  "test": {
+    "cutoff": "2026-04-08",
+    "users": 48093,
+    "target_pairs": 320186,
+    "users_with_new_targets": 45659,
+    "models": {
+      "item2vec": {
+        "recall@200": 0.01248303854031503,
+        "hits": 2421,
+        "hits_new_to_user": 126,
+        "recall_new_to_user@200": 0.0005298747137591224,
+        "users_with_hits": 2109
+      },
+      "item2vec_novel_only": {
+        "recall@200": 0.000496624729069751,
+        "hits": 127,
+        "hits_new_to_user": 127,
+        "recall_new_to_user@200": 0.0005307872757220797,
+        "users_with_hits": 77
+      },
+      "global": {
+        "recall@200": 0.0006915159993040166,
+        "hits": 186,
+        "hits_new_to_user": 156,
+        "recall_new_to_user@200": 0.0006658400830265583,
+        "users_with_hits": 170
+      },
+      "region": {
+        "recall@200": 0.0031821615995196915,
+        "hits": 815,
+        "hits_new_to_user": 546,
+        "recall_new_to_user@200": 0.002538017570118496,
+        "users_with_hits": 706
+      },
+      "category": {
+        "recall@200": 0.002593119127998528,
+        "hits": 814,
+        "hits_new_to_user": 670,
+        "recall_new_to_user@200": 0.0023517971491930543,
+        "users_with_hits": 636
+      },
+      "region_category": {
+        "recall@200": 0.017365948926496524,
+        "hits": 4452,
+        "hits_new_to_user": 2450,
+        "recall_new_to_user@200": 0.010421189658474439,
+        "users_with_hits": 3114
+      },
+      "als": {
+        "recall@200": 0.014041826397375022,
+        "hits": 7656,
+        "hits_new_to_user": 2239,
+        "recall_new_to_user@200": 0.007007472788603373,
+        "users_with_hits": 3375
+      },
+      "als_history_rule": {
+        "recall@200": 0.021470304550698,
+        "hits": 8597,
+        "hits_new_to_user": 2610,
+        "recall_new_to_user@200": 0.010534830485117164,
+        "users_with_hits": 4332
+      },
+      "hybrid": {
+        "recall@200": 0.13363136644553789,
+        "hits": 33850,
+        "hits_new_to_user": 1551,
+        "recall_new_to_user@200": 0.007423757189428891,
+        "users_with_hits": 16891
+      },
+      "hybrid_without_item2vec": {
+        "recall@200": 0.13363136644553789,
+        "hits": 33850,
+        "hits_new_to_user": 1551,
+        "recall_new_to_user@200": 0.007423757189428891,
+        "users_with_hits": 16891
+      },
+      "hybrid_without_recent": {
+        "recall@200": 0.027771659925872133,
+        "hits": 8643,
+        "hits_new_to_user": 2377,
+        "recall_new_to_user@200": 0.009809368975077897,
+        "users_with_hits": 5287
+      },
+      "hybrid_als_region_only": {
+        "recall@200": 0.021250862069184594,
+        "hits": 8190,
+        "hits_new_to_user": 2630,
+        "recall_new_to_user@200": 0.010685984386758223,
+        "users_with_hits": 4362
+      },
+      "hybrid_for_novelty": {
+        "recall@200": 0.02062371163724602,
+        "hits": 7521,
+        "hits_new_to_user": 2594,
+        "recall_new_to_user@200": 0.01071209853136622,
+        "users_with_hits": 4270
+      },
+      "recent_with_region_fallback": {
+        "recall@200": 0.13363136644553789,
+        "hits": 33850,
+        "hits_new_to_user": 1551,
+        "recall_new_to_user@200": 0.007423757189428891,
+        "users_with_hits": 16891
+      }
+    },
+    "segments": {
+      "51–200": {
+        "users": 16755,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.16642049711449958,
+            "hits": 12501,
+            "hits_new_to_user": 555,
+            "recall_new_to_user@200": 0.006540783267433809,
+            "users_with_hits": 6600
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.16642049711449958,
+            "hits": 12501,
+            "hits_new_to_user": 555,
+            "recall_new_to_user@200": 0.006540783267433809,
+            "users_with_hits": 6600
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.02775374693450438,
+            "hits": 2336,
+            "hits_new_to_user": 876,
+            "recall_new_to_user@200": 0.00997603757746465,
+            "users_with_hits": 1705
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.019424488218471196,
+            "hits": 1889,
+            "hits_new_to_user": 984,
+            "recall_new_to_user@200": 0.011143897971487788,
+            "users_with_hits": 1284
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.019424488218471196,
+            "hits": 1889,
+            "hits_new_to_user": 984,
+            "recall_new_to_user@200": 0.011143897971487788,
+            "users_with_hits": 1284
+          },
+          "region_category": {
+            "recall@200": 0.01957973611205505,
+            "hits": 1848,
+            "hits_new_to_user": 960,
+            "recall_new_to_user@200": 0.0107849416499155,
+            "users_with_hits": 1271
+          },
+          "als": {
+            "recall@200": 0.010060117381222644,
+            "hits": 1482,
+            "hits_new_to_user": 848,
+            "recall_new_to_user@200": 0.006841345120937633,
+            "users_with_hits": 779
+          },
+          "als_history_rule": {
+            "recall@200": 0.01957973611205505,
+            "hits": 1848,
+            "hits_new_to_user": 960,
+            "recall_new_to_user@200": 0.0107849416499155,
+            "users_with_hits": 1271
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.16642049711449958,
+            "hits": 12501,
+            "hits_new_to_user": 555,
+            "recall_new_to_user@200": 0.006540783267433809,
+            "users_with_hits": 6600
+          }
+        }
+      },
+      "11–50": {
+        "users": 9156,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.13260163606861372,
+            "hits": 4203,
+            "hits_new_to_user": 679,
+            "recall_new_to_user@200": 0.01796268477209108,
+            "users_with_hits": 2568
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.13260163606861372,
+            "hits": 4203,
+            "hits_new_to_user": 679,
+            "recall_new_to_user@200": 0.01796268477209108,
+            "users_with_hits": 2568
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.04069931552207131,
+            "hits": 1419,
+            "hits_new_to_user": 682,
+            "recall_new_to_user@200": 0.017851857788574288,
+            "users_with_hits": 1030
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.02934573298871888,
+            "hits": 1120,
+            "hits_new_to_user": 737,
+            "recall_new_to_user@200": 0.01980081468553723,
+            "users_with_hits": 758
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.028552309975463784,
+            "hits": 1113,
+            "hits_new_to_user": 743,
+            "recall_new_to_user@200": 0.019553811813960528,
+            "users_with_hits": 762
+          },
+          "region_category": {
+            "recall@200": 0.02934573298871888,
+            "hits": 1120,
+            "hits_new_to_user": 737,
+            "recall_new_to_user@200": 0.01980081468553723,
+            "users_with_hits": 758
+          },
+          "als": {
+            "recall@200": 0.01375268343153979,
+            "hits": 708,
+            "hits_new_to_user": 582,
+            "recall_new_to_user@200": 0.011982218573203075,
+            "users_with_hits": 411
+          },
+          "als_history_rule": {
+            "recall@200": 0.02934573298871888,
+            "hits": 1120,
+            "hits_new_to_user": 737,
+            "recall_new_to_user@200": 0.01980081468553723,
+            "users_with_hits": 758
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.13260163606861372,
+            "hits": 4203,
+            "hits_new_to_user": 679,
+            "recall_new_to_user@200": 0.01796268477209108,
+            "users_with_hits": 2568
+          }
+        }
+      },
+      "201+": {
+        "users": 13975,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.15145892202718897,
+            "hits": 16263,
+            "hits_new_to_user": 0,
+            "recall_new_to_user@200": 0.0,
+            "users_with_hits": 7079
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.15145892202718897,
+            "hits": 16263,
+            "hits_new_to_user": 0,
+            "recall_new_to_user@200": 0.0,
+            "users_with_hits": 7079
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.024360057775383782,
+            "hits": 4377,
+            "hits_new_to_user": 511,
+            "recall_new_to_user@200": 0.004429063703314124,
+            "users_with_hits": 2172
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.02262195687702792,
+            "hits": 4783,
+            "hits_new_to_user": 589,
+            "recall_new_to_user@200": 0.004571159885384997,
+            "users_with_hits": 2042
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.020983533648844865,
+            "hits": 4121,
+            "hits_new_to_user": 547,
+            "recall_new_to_user@200": 0.0048203733542805235,
+            "users_with_hits": 1946
+          },
+          "region_category": {
+            "recall@200": 0.00906644301453812,
+            "hits": 1086,
+            "hits_new_to_user": 433,
+            "recall_new_to_user@200": 0.004085061386451907,
+            "users_with_hits": 807
+          },
+          "als": {
+            "recall@200": 0.02319100652328385,
+            "hits": 5231,
+            "hits_new_to_user": 593,
+            "recall_new_to_user@200": 0.004474459247891315,
+            "users_with_hits": 2025
+          },
+          "als_history_rule": {
+            "recall@200": 0.02319100652328385,
+            "hits": 5231,
+            "hits_new_to_user": 593,
+            "recall_new_to_user@200": 0.004474459247891315,
+            "users_with_hits": 2025
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.15145892202718897,
+            "hits": 16263,
+            "hits_new_to_user": 0,
+            "recall_new_to_user@200": 0.0,
+            "users_with_hits": 7079
+          }
+        }
+      },
+      "1–10": {
+        "users": 3544,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.08533158105844292,
+            "hits": 858,
+            "hits_new_to_user": 292,
+            "recall_new_to_user@200": 0.022445100383864495,
+            "users_with_hits": 623
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.08533158105844292,
+            "hits": 858,
+            "hits_new_to_user": 292,
+            "recall_new_to_user@200": 0.022445100383864495,
+            "users_with_hits": 623
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.04298248637973389,
+            "hits": 486,
+            "hits_new_to_user": 283,
+            "recall_new_to_user@200": 0.0216096596888979,
+            "users_with_hits": 359
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.030057926615445013,
+            "hits": 373,
+            "hits_new_to_user": 295,
+            "recall_new_to_user@200": 0.022509851931610276,
+            "users_with_hits": 257
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.030057926615445013,
+            "hits": 373,
+            "hits_new_to_user": 295,
+            "recall_new_to_user@200": 0.022509851931610276,
+            "users_with_hits": 257
+          },
+          "region_category": {
+            "recall@200": 0.030057926615445013,
+            "hits": 373,
+            "hits_new_to_user": 295,
+            "recall_new_to_user@200": 0.022509851931610276,
+            "users_with_hits": 257
+          },
+          "als": {
+            "recall@200": 0.01454251288882729,
+            "hits": 210,
+            "hits_new_to_user": 191,
+            "recall_new_to_user@200": 0.013140006031255341,
+            "users_with_hits": 139
+          },
+          "als_history_rule": {
+            "recall@200": 0.030057926615445013,
+            "hits": 373,
+            "hits_new_to_user": 295,
+            "recall_new_to_user@200": 0.022509851931610276,
+            "users_with_hits": 257
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.08533158105844292,
+            "hits": 858,
+            "hits_new_to_user": 292,
+            "recall_new_to_user@200": 0.022445100383864495,
+            "users_with_hits": 623
+          }
+        }
+      },
+      "0": {
+        "users": 4663,
+        "models": {
+          "hybrid": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "hybrid_without_item2vec": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "hybrid_without_recent": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "hybrid_als_region_only": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "hybrid_for_novelty": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "region_category": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "als": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "als_history_rule": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          },
+          "recent_with_region_fallback": {
+            "recall@200": 0.0011159637286076534,
+            "hits": 25,
+            "hits_new_to_user": 25,
+            "recall_new_to_user@200": 0.0011159637286076534,
+            "users_with_hits": 21
+          }
+        }
+      }
+    },
+    "hybrid_vs_prior_hybrid": {
+      "delta": 0.11216106189483988,
+      "ci95": [
+        0.10996661939765812,
+        0.11435550439202163
+      ],
+      "better": 14589,
+      "worse": 812,
+      "equal": 32692
+    },
+    "hybrid_novelty_vs_prior_hybrid": {
+      "delta": 0.0001772680462490568,
+      "ci95": [
+        -0.00010562484429637692,
+        0.0004601609367944905
+      ],
+      "better": 274,
+      "worse": 293,
+      "equal": 45092
+    },
+    "source_union_oracle": {
+      "mean_candidates": 643.5177052793546,
+      "recall@200": 0.14163893423742344,
+      "recall_new_to_user@200": 0.014957749451470449
+    }
+  }
+}

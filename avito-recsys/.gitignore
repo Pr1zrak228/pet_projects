@@ -1,0 +1,11 @@
+/.venv/
+/data/
+/runs/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.parquet
+*.pq
+*.npz
+*.npy
+*.cbm

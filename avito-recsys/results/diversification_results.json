@@ -1,0 +1,1376 @@
+{
+  "k": 20,
+  "history_days": 14,
+  "validation_ndcg_relative_loss_budget": 0.02,
+  "selection": "Maximize mean distinct categories within NDCG loss budget per pool on validation",
+  "adaptive_cap": "round(cap + strength * n/(n+20) * (20*share - cap)); clip to [ceil(cap/2), min(20,2*cap)]",
+  "fill_rule": "Backfill from skipped candidates by CatBoost score if limits leave fewer than 20",
+  "pools": {
+    "hybrid": {
+      "selected": {
+        "fixed": {
+          "cap": 12,
+          "strength": 0.0
+        },
+        "adaptive": {
+          "cap": 10,
+          "strength": 0.85
+        }
+      },
+      "validation_grid": [
+        {
+          "params": {
+            "cap": 2,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.06343259898520368,
+          "categories": 7.183595023994782,
+          "new_share": 0.14258957275311,
+          "within_loss_budget": false,
+          "refill_user_share": 0.7256674276662163
+        },
+        {
+          "params": {
+            "cap": 3,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.06433711803484937,
+          "categories": 6.256231654475143,
+          "new_share": 0.1477822298839864,
+          "within_loss_budget": false,
+          "refill_user_share": 0.5765969342589573
+        },
+        {
+          "params": {
+            "cap": 4,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.06531924783414797,
+          "categories": 5.6744164375902715,
+          "new_share": 0.15345478264921028,
+          "within_loss_budget": false,
+          "refill_user_share": 0.47926664492382237
+        },
+        {
+          "params": {
+            "cap": 5,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.06609982001983059,
+          "categories": 5.320505055211294,
+          "new_share": 0.15818618086940314,
+          "within_loss_budget": false,
+          "refill_user_share": 0.40495270931370264
+        },
+        {
+          "params": {
+            "cap": 6,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.06677762432142405,
+          "categories": 5.066742766621628,
+          "new_share": 0.16079415738713135,
+          "within_loss_budget": false,
+          "refill_user_share": 0.341681032474491
+        },
+        {
+          "params": {
+            "cap": 8,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.06794869491359913,
+          "categories": 4.651749522433956,
+          "new_share": 0.1577691841774216,
+          "within_loss_budget": false,
+          "refill_user_share": 0.26114709034151795
+        },
+        {
+          "params": {
+            "cap": 10,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.06877420594408078,
+          "categories": 4.325933000978428,
+          "new_share": 0.1545322182360341,
+          "within_loss_budget": false,
+          "refill_user_share": 0.18820761310161674
+        },
+        {
+          "params": {
+            "cap": 12,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.06944706613780728,
+          "categories": 4.136001490937893,
+          "new_share": 0.14927316777710478,
+          "within_loss_budget": true,
+          "refill_user_share": 0.17402040721241205
+        },
+        {
+          "params": {
+            "cap": 16,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.07026425750093332,
+          "categories": 3.849951078600382,
+          "new_share": 0.14187788286819178,
+          "within_loss_budget": true,
+          "refill_user_share": 0.1380748264455109
+        },
+        {
+          "params": {
+            "cap": 2,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.06636083293149653,
+          "categories": 7.237478451288264,
+          "new_share": 0.14040092251782138,
+          "within_loss_budget": false,
+          "refill_user_share": 0.7366863905325444
+        },
+        {
+          "params": {
+            "cap": 2,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.06649138699400595,
+          "categories": 7.269836462749849,
+          "new_share": 0.13930368541210456,
+          "within_loss_budget": false,
+          "refill_user_share": 0.7450030284675954
+        },
+        {
+          "params": {
+            "cap": 3,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.06656676205467339,
+          "categories": 6.182663187811583,
+          "new_share": 0.14307645715883147,
+          "within_loss_budget": false,
+          "refill_user_share": 0.5495037972324466
+        },
+        {
+          "params": {
+            "cap": 3,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.06676507558463934,
+          "categories": 6.088081815216885,
+          "new_share": 0.14242650142105015,
+          "within_loss_budget": false,
+          "refill_user_share": 0.5347341937287425
+        },
+        {
+          "params": {
+            "cap": 4,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.06735170390584562,
+          "categories": 5.5966547081023155,
+          "new_share": 0.1467502213110935,
+          "within_loss_budget": false,
+          "refill_user_share": 0.4493314075385547
+        },
+        {
+          "params": {
+            "cap": 4,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.06742623551148196,
+          "categories": 5.660019568559847,
+          "new_share": 0.14326515398592926,
+          "within_loss_budget": false,
+          "refill_user_share": 0.45487583282858873
+        },
+        {
+          "params": {
+            "cap": 5,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.06780681338990494,
+          "categories": 5.236896053673764,
+          "new_share": 0.14931160601966176,
+          "within_loss_budget": false,
+          "refill_user_share": 0.3697060056842007
+        },
+        {
+          "params": {
+            "cap": 5,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.06808207970611907,
+          "categories": 5.179797791548245,
+          "new_share": 0.14636467409029494,
+          "within_loss_budget": false,
+          "refill_user_share": 0.35903648138657224
+        },
+        {
+          "params": {
+            "cap": 6,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.06823306492423996,
+          "categories": 4.992754973675628,
+          "new_share": 0.15122536458090666,
+          "within_loss_budget": false,
+          "refill_user_share": 0.303685412104552
+        },
+        {
+          "params": {
+            "cap": 6,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.0684507564559833,
+          "categories": 4.992475422820668,
+          "new_share": 0.1463751572473559,
+          "within_loss_budget": false,
+          "refill_user_share": 0.29811769090993806
+        },
+        {
+          "params": {
+            "cap": 8,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.06883480240647014,
+          "categories": 4.605413968224386,
+          "new_share": 0.14969016446908634,
+          "within_loss_budget": false,
+          "refill_user_share": 0.23118855705167032
+        },
+        {
+          "params": {
+            "cap": 8,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.06919816126933363,
+          "categories": 4.566905837953688,
+          "new_share": 0.1449040208731305,
+          "within_loss_budget": false,
+          "refill_user_share": 0.1959185575175884
+        },
+        {
+          "params": {
+            "cap": 10,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.06930398658728924,
+          "categories": 4.3146810790663,
+          "new_share": 0.14816894190001398,
+          "within_loss_budget": false,
+          "refill_user_share": 0.1613008433117458
+        },
+        {
+          "params": {
+            "cap": 10,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.06951069031007175,
+          "categories": 4.32383636956623,
+          "new_share": 0.14413525602199131,
+          "within_loss_budget": true,
+          "refill_user_share": 0.13290313562875647
+        },
+        {
+          "params": {
+            "cap": 12,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.06969778621933098,
+          "categories": 4.12055630620137,
+          "new_share": 0.14494478870614544,
+          "within_loss_budget": true,
+          "refill_user_share": 0.150002329590458
+        },
+        {
+          "params": {
+            "cap": 12,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.06979144524369868,
+          "categories": 4.142035130224107,
+          "new_share": 0.14230536271723432,
+          "within_loss_budget": true,
+          "refill_user_share": 0.12640357825094348
+        },
+        {
+          "params": {
+            "cap": 16,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.07030612387856182,
+          "categories": 3.8747379210734754,
+          "new_share": 0.14068513255369705,
+          "within_loss_budget": true,
+          "refill_user_share": 0.12111540791128919
+        },
+        {
+          "params": {
+            "cap": 16,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.07017644738514252,
+          "categories": 3.9199552718632065,
+          "new_share": 0.13985812794110797,
+          "within_loss_budget": true,
+          "refill_user_share": 0.11072543446862042
+        }
+      ],
+      "validation": {
+        "catboost": {
+          "ndcg@20": 0.0707193395769444,
+          "categories": 3.5595443321064155,
+          "new_share": 0.1395343148674463,
+          "novel_ndcg@20": 0.0003356007252677442,
+          "refill_user_share": 0.0,
+          "refill_slots_per_user": 0.0,
+          "segments": {
+            "0": {
+              "users": 3076,
+              "ndcg@20": 0.0005092478977513768,
+              "categories": 5.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3003,
+              "ndcg@20": 0.06322418633742992,
+              "categories": 1.7732267732267732,
+              "new_share": 0.7468198468198468
+            },
+            "11–50": {
+              "users": 7988,
+              "ndcg@20": 0.08118947717733974,
+              "categories": 3.1561091637456182,
+              "new_share": 0.0809026039058588
+            },
+            "51–200": {
+              "users": 15491,
+              "ndcg@20": 0.07814433487014923,
+              "categories": 3.626040926989865,
+              "new_share": 0.0015944742108320962
+            },
+            "201+": {
+              "users": 13368,
+              "ndcg@20": 0.0736979546236579,
+              "categories": 3.7933871932974266,
+              "new_share": 0.0
+            }
+          }
+        },
+        "fixed": {
+          "ndcg@20": 0.06944706613780728,
+          "categories": 4.136001490937893,
+          "new_share": 0.14927316777710478,
+          "novel_ndcg@20": 0.0003066454379720144,
+          "refill_user_share": 0.17402040721241205,
+          "refill_slots_per_user": 1.1127521781670782,
+          "vs_catboost": {
+            "ndcg@20": {
+              "users": 42926,
+              "original": 0.0707193395769444,
+              "reranked": 0.06944706613780728,
+              "delta": -0.0012722734391371181,
+              "ci95": [
+                -0.0014162096582311262,
+                -0.0011283372200431101
+              ]
+            },
+            "categories": {
+              "users": 42926,
+              "original": 3.5595443321064155,
+              "reranked": 4.136001490937893,
+              "delta": 0.5764571588314774,
+              "ci95": [
+                0.5669654207676964,
+                0.5859488968952584
+              ]
+            },
+            "new_share": {
+              "users": 42926,
+              "original": 0.1395343148674463,
+              "reranked": 0.14927316777710478,
+              "delta": 0.009738852909658481,
+              "ci95": [
+                0.009321187377720261,
+                0.010156518441596702
+              ]
+            }
+          },
+          "segments": {
+            "0": {
+              "users": 3076,
+              "ndcg@20": 0.0005092478977513768,
+              "categories": 6.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3003,
+              "ndcg@20": 0.06318978370072637,
+              "categories": 1.794871794871795,
+              "new_share": 0.7469197469197469
+            },
+            "11–50": {
+              "users": 7988,
+              "ndcg@20": 0.08026453266356764,
+              "categories": 3.457936905358037,
+              "new_share": 0.1146907861792689
+            },
+            "51–200": {
+              "users": 15491,
+              "ndcg@20": 0.07661107910511192,
+              "categories": 4.254341230391841,
+              "new_share": 0.01113872571170357
+            },
+            "201+": {
+              "users": 13368,
+              "ndcg@20": 0.07194973673779802,
+              "categories": 4.501047277079593,
+              "new_share": 0.0
+            }
+          }
+        },
+        "adaptive": {
+          "ndcg@20": 0.06951069031007175,
+          "categories": 4.32383636956623,
+          "new_share": 0.14413525602199131,
+          "novel_ndcg@20": 0.00030749758732931507,
+          "refill_user_share": 0.13290313562875647,
+          "refill_slots_per_user": 0.7228719191166193,
+          "vs_catboost": {
+            "ndcg@20": {
+              "users": 42926,
+              "original": 0.0707193395769444,
+              "reranked": 0.06951069031007175,
+              "delta": -0.0012086492668726544,
+              "ci95": [
+                -0.0013706168588185626,
+                -0.0010466816749267463
+              ]
+            },
+            "categories": {
+              "users": 42926,
+              "original": 3.5595443321064155,
+              "reranked": 4.32383636956623,
+              "delta": 0.7642920374598146,
+              "ci95": [
+                0.7549271684532792,
+                0.7736569064663499
+              ]
+            },
+            "new_share": {
+              "users": 42926,
+              "original": 0.1395343148674463,
+              "reranked": 0.14413525602199131,
+              "delta": 0.004600941154545031,
+              "ci95": [
+                0.004349201767272762,
+                0.0048526805418173
+              ]
+            }
+          },
+          "segments": {
+            "0": {
+              "users": 3076,
+              "ndcg@20": 0.0005092478977513768,
+              "categories": 7.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3003,
+              "ndcg@20": 0.06316628833522821,
+              "categories": 1.7958707958707958,
+              "new_share": 0.7469530469530471
+            },
+            "11–50": {
+              "users": 7988,
+              "ndcg@20": 0.08044584444642851,
+              "categories": 3.5041311967951927,
+              "new_share": 0.10128943415122685
+            },
+            "51–200": {
+              "users": 15491,
+              "ndcg@20": 0.07666498546804847,
+              "categories": 4.380349880575818,
+              "new_share": 0.00380543541411142
+            },
+            "201+": {
+              "users": 13368,
+              "ndcg@20": 0.07198850886612482,
+              "categories": 4.70025433871933,
+              "new_share": 0.0
+            }
+          }
+        }
+      },
+      "test": {
+        "catboost": {
+          "ndcg@20": 0.07072207839200591,
+          "categories": 3.745888174994282,
+          "new_share": 0.16785083068221987,
+          "novel_ndcg@20": 0.00037567769368699705,
+          "refill_user_share": 0.0,
+          "refill_slots_per_user": 0.0,
+          "segments": {
+            "0": {
+              "users": 4663,
+              "ndcg@20": 0.0005458268450524509,
+              "categories": 7.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3544,
+              "ndcg@20": 0.06294756042989008,
+              "categories": 1.7313769751693002,
+              "new_share": 0.7498871331828442
+            },
+            "11–50": {
+              "users": 9156,
+              "ndcg@20": 0.08015525458787323,
+              "categories": 3.122433377020533,
+              "new_share": 0.0799475753604194
+            },
+            "51–200": {
+              "users": 16755,
+              "ndcg@20": 0.08141511103113902,
+              "categories": 3.5751119068934645,
+              "new_share": 0.0011847209788122949
+            },
+            "201+": {
+              "users": 13975,
+              "ndcg@20": 0.07710868515430612,
+              "categories": 3.784186046511628,
+              "new_share": 0.0
+            }
+          }
+        },
+        "fixed": {
+          "ndcg@20": 0.06938337385485195,
+          "categories": 4.240637930675982,
+          "new_share": 0.17819849042480196,
+          "novel_ndcg@20": 0.0003433705352599949,
+          "refill_user_share": 0.17954795916245608,
+          "refill_slots_per_user": 1.1578400182978812,
+          "vs_catboost": {
+            "ndcg@20": {
+              "users": 48093,
+              "original": 0.07072207839200591,
+              "reranked": 0.06938337385485195,
+              "delta": -0.0013387045371539457,
+              "ci95": [
+                -0.001474834203421929,
+                -0.0012025748708859624
+              ]
+            },
+            "categories": {
+              "users": 48093,
+              "original": 3.745888174994282,
+              "reranked": 4.240637930675982,
+              "delta": 0.49474975568170004,
+              "ci95": [
+                0.48584020143420925,
+                0.5036593099291908
+              ]
+            },
+            "new_share": {
+              "users": 48093,
+              "original": 0.16785083068221987,
+              "reranked": 0.17819849042480196,
+              "delta": 0.01034765974258208,
+              "ci95": [
+                0.009935949588397702,
+                0.010759369896766457
+              ]
+            }
+          },
+          "segments": {
+            "0": {
+              "users": 4663,
+              "ndcg@20": 0.0005458268450524509,
+              "categories": 7.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3544,
+              "ndcg@20": 0.06286973380587618,
+              "categories": 1.7660835214446953,
+              "new_share": 0.7496755079006772
+            },
+            "11–50": {
+              "users": 9156,
+              "ndcg@20": 0.07893827761610078,
+              "categories": 3.4173219746614243,
+              "new_share": 0.1142092616863259
+            },
+            "51–200": {
+              "users": 16755,
+              "ndcg@20": 0.07968046262878138,
+              "categories": 4.219576245896747,
+              "new_share": 0.012208296031035513
+            },
+            "201+": {
+              "users": 13975,
+              "ndcg@20": 0.07539850092426756,
+              "categories": 4.512128801431127,
+              "new_share": 0.0
+            }
+          }
+        },
+        "adaptive": {
+          "ndcg@20": 0.06946583086311237,
+          "categories": 4.346599297195018,
+          "new_share": 0.1726467469278273,
+          "novel_ndcg@20": 0.00034507058028412604,
+          "refill_user_share": 0.14006196327947934,
+          "refill_slots_per_user": 0.773376582870688,
+          "vs_catboost": {
+            "ndcg@20": {
+              "users": 48093,
+              "original": 0.07072207839200591,
+              "reranked": 0.06946583086311237,
+              "delta": -0.001256247528893549,
+              "ci95": [
+                -0.0014036258319524394,
+                -0.0011088692258346587
+              ]
+            },
+            "categories": {
+              "users": 48093,
+              "original": 3.745888174994282,
+              "reranked": 4.346599297195018,
+              "delta": 0.6007111222007361,
+              "ci95": [
+                0.5923656928009216,
+                0.6090565516005506
+              ]
+            },
+            "new_share": {
+              "users": 48093,
+              "original": 0.16785083068221987,
+              "reranked": 0.1726467469278273,
+              "delta": 0.004795916245607468,
+              "ci95": [
+                0.004553995004284104,
+                0.005037837486930832
+              ]
+            }
+          },
+          "segments": {
+            "0": {
+              "users": 4663,
+              "ndcg@20": 0.0005458268450524509,
+              "categories": 7.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3544,
+              "ndcg@20": 0.062872608392059,
+              "categories": 1.768058690744921,
+              "new_share": 0.7496613995485328
+            },
+            "11–50": {
+              "users": 9156,
+              "ndcg@20": 0.07922177533407013,
+              "categories": 3.465814766273482,
+              "new_share": 0.10037134119702927
+            },
+            "51–200": {
+              "users": 16755,
+              "ndcg@20": 0.07988853379028872,
+              "categories": 4.331900925096986,
+              "new_share": 0.0038376603998806335
+            },
+            "201+": {
+              "users": 13975,
+              "ndcg@20": 0.07524633490981698,
+              "categories": 4.709838998211091,
+              "new_share": 0.0
+            }
+          }
+        }
+      }
+    },
+    "hybrid_for_novelty": {
+      "selected": {
+        "fixed": {
+          "cap": 16,
+          "strength": 0.0
+        },
+        "adaptive": {
+          "cap": 16,
+          "strength": 0.85
+        }
+      },
+      "validation_grid": [
+        {
+          "params": {
+            "cap": 2,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.011780252171887452,
+          "categories": 6.3409588594325115,
+          "new_share": 0.7762113870381587,
+          "within_loss_budget": false,
+          "refill_user_share": 0.840795788100452
+        },
+        {
+          "params": {
+            "cap": 3,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.011859908663193749,
+          "categories": 5.691725294693193,
+          "new_share": 0.783229278292876,
+          "within_loss_budget": false,
+          "refill_user_share": 0.729651027349392
+        },
+        {
+          "params": {
+            "cap": 4,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.011974679587166004,
+          "categories": 5.163909984624703,
+          "new_share": 0.7848005870567953,
+          "within_loss_budget": false,
+          "refill_user_share": 0.5911335787168616
+        },
+        {
+          "params": {
+            "cap": 5,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.012095888203255767,
+          "categories": 4.586637469132927,
+          "new_share": 0.7826736709686438,
+          "within_loss_budget": false,
+          "refill_user_share": 0.44774728602711644
+        },
+        {
+          "params": {
+            "cap": 6,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.012227494005772374,
+          "categories": 4.247682057494292,
+          "new_share": 0.7782637562316544,
+          "within_loss_budget": false,
+          "refill_user_share": 0.38244886548944695
+        },
+        {
+          "params": {
+            "cap": 8,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.012481533275140077,
+          "categories": 3.584191399152029,
+          "new_share": 0.7669128267250618,
+          "within_loss_budget": false,
+          "refill_user_share": 0.22946466011275218
+        },
+        {
+          "params": {
+            "cap": 10,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.01268541243295854,
+          "categories": 3.0877090807436054,
+          "new_share": 0.7568082281134977,
+          "within_loss_budget": false,
+          "refill_user_share": 0.16043889484228674
+        },
+        {
+          "params": {
+            "cap": 12,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.01283787882028049,
+          "categories": 3.004519405488515,
+          "new_share": 0.748965661836649,
+          "within_loss_budget": false,
+          "refill_user_share": 0.1502585845408377
+        },
+        {
+          "params": {
+            "cap": 16,
+            "strength": 0.0
+          },
+          "ndcg@20": 0.013065245100038191,
+          "categories": 2.7529702278339467,
+          "new_share": 0.7386735311932162,
+          "within_loss_budget": true,
+          "refill_user_share": 0.12360806970134651
+        },
+        {
+          "params": {
+            "cap": 2,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.012401502737004832,
+          "categories": 6.434491916321111,
+          "new_share": 0.7633800027955087,
+          "within_loss_budget": false,
+          "refill_user_share": 0.8661650281880445
+        },
+        {
+          "params": {
+            "cap": 2,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.012414479563217638,
+          "categories": 6.4266179005730795,
+          "new_share": 0.7628313842426502,
+          "within_loss_budget": false,
+          "refill_user_share": 0.8643945394399665
+        },
+        {
+          "params": {
+            "cap": 3,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.012371337107874055,
+          "categories": 5.661137771979686,
+          "new_share": 0.7709581605553744,
+          "within_loss_budget": false,
+          "refill_user_share": 0.7208451754181615
+        },
+        {
+          "params": {
+            "cap": 3,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.012398798562878734,
+          "categories": 5.596584820388576,
+          "new_share": 0.770284908913013,
+          "within_loss_budget": false,
+          "refill_user_share": 0.7014396869030425
+        },
+        {
+          "params": {
+            "cap": 4,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.012479223801669971,
+          "categories": 5.210105763406793,
+          "new_share": 0.769480035409775,
+          "within_loss_budget": false,
+          "refill_user_share": 0.6035269999534082
+        },
+        {
+          "params": {
+            "cap": 4,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.012521661935943137,
+          "categories": 5.252154871173648,
+          "new_share": 0.7671958719657083,
+          "within_loss_budget": false,
+          "refill_user_share": 0.6217676932395285
+        },
+        {
+          "params": {
+            "cap": 5,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.012541228137983555,
+          "categories": 4.7238503471089786,
+          "new_share": 0.7680636444113125,
+          "within_loss_budget": false,
+          "refill_user_share": 0.4774728602711643
+        },
+        {
+          "params": {
+            "cap": 5,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.01260436161099158,
+          "categories": 4.700205003960304,
+          "new_share": 0.7660182639891907,
+          "within_loss_budget": false,
+          "refill_user_share": 0.47707682989330474
+        },
+        {
+          "params": {
+            "cap": 6,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.012570312425441911,
+          "categories": 4.330964916367702,
+          "new_share": 0.7653834505893865,
+          "within_loss_budget": false,
+          "refill_user_share": 0.384265946046685
+        },
+        {
+          "params": {
+            "cap": 6,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.012677627982049173,
+          "categories": 4.456623025672087,
+          "new_share": 0.7625040767833015,
+          "within_loss_budget": false,
+          "refill_user_share": 0.4125005823976145
+        },
+        {
+          "params": {
+            "cap": 8,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.012689894940437546,
+          "categories": 3.6433862926897453,
+          "new_share": 0.7597237105716815,
+          "within_loss_budget": false,
+          "refill_user_share": 0.221311093509761
+        },
+        {
+          "params": {
+            "cap": 8,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.012757538398715228,
+          "categories": 3.799282486138937,
+          "new_share": 0.75651469971579,
+          "within_loss_budget": false,
+          "refill_user_share": 0.23498578949820623
+        },
+        {
+          "params": {
+            "cap": 10,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.012754587499269091,
+          "categories": 3.1894655919489354,
+          "new_share": 0.7532427899175325,
+          "within_loss_budget": false,
+          "refill_user_share": 0.15030517634999768
+        },
+        {
+          "params": {
+            "cap": 10,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.012790913751876633,
+          "categories": 3.3145413036388205,
+          "new_share": 0.7526289428318501,
+          "within_loss_budget": false,
+          "refill_user_share": 0.15121371662861668
+        },
+        {
+          "params": {
+            "cap": 12,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.012879139315679104,
+          "categories": 3.0114848809579278,
+          "new_share": 0.7478824022736803,
+          "within_loss_budget": false,
+          "refill_user_share": 0.13285654381959652
+        },
+        {
+          "params": {
+            "cap": 12,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.01284682810335733,
+          "categories": 3.10182639891907,
+          "new_share": 0.7493116060196616,
+          "within_loss_budget": false,
+          "refill_user_share": 0.1206494898196897
+        },
+        {
+          "params": {
+            "cap": 16,
+            "strength": 0.5
+          },
+          "ndcg@20": 0.013032027372197604,
+          "categories": 2.7845128826352328,
+          "new_share": 0.7402436751619066,
+          "within_loss_budget": true,
+          "refill_user_share": 0.11060895494572054
+        },
+        {
+          "params": {
+            "cap": 16,
+            "strength": 0.85
+          },
+          "ndcg@20": 0.012960677957777876,
+          "categories": 2.8264222149746074,
+          "new_share": 0.743569165540698,
+          "within_loss_budget": true,
+          "refill_user_share": 0.10054512416717142
+        }
+      ],
+      "validation": {
+        "catboost": {
+          "ndcg@20": 0.013173904928258323,
+          "categories": 2.284140148161953,
+          "new_share": 0.7336532637562317,
+          "novel_ndcg@20": 0.001383712593090979,
+          "refill_user_share": 0.0,
+          "refill_slots_per_user": 0.0,
+          "segments": {
+            "0": {
+              "users": 3076,
+              "ndcg@20": 0.0009218069943046362,
+              "categories": 4.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3003,
+              "ndcg@20": 0.012819465920280012,
+              "categories": 1.3506493506493507,
+              "new_share": 0.9725607725607726
+            },
+            "11–50": {
+              "users": 7988,
+              "ndcg@20": 0.0145950605967809,
+              "categories": 1.8214822233350025,
+              "new_share": 0.8853655483224836
+            },
+            "51–200": {
+              "users": 15491,
+              "ndcg@20": 0.010456429271786832,
+              "categories": 2.140855980892131,
+              "new_share": 0.7456038990381512
+            },
+            "201+": {
+              "users": 13368,
+              "ndcg@20": 0.018372592652677985,
+              "categories": 2.541517055655296,
+              "new_share": 0.5141943447037702
+            }
+          }
+        },
+        "fixed": {
+          "ndcg@20": 0.013065245100038191,
+          "categories": 2.7529702278339467,
+          "new_share": 0.7386735311932162,
+          "novel_ndcg@20": 0.0013291633702413098,
+          "refill_user_share": 0.12360806970134651,
+          "refill_slots_per_user": 0.43866188324092625,
+          "vs_catboost": {
+            "ndcg@20": {
+              "users": 42926,
+              "original": 0.013173904928258323,
+              "reranked": 0.013065245100038191,
+              "delta": -0.000108659828220136,
+              "ci95": [
+                -0.00014702179996097382,
+                -7.02978564792982e-05
+              ]
+            },
+            "categories": {
+              "users": 42926,
+              "original": 2.284140148161953,
+              "reranked": 2.7529702278339467,
+              "delta": 0.46883007967199364,
+              "ci95": [
+                0.4611678449734814,
+                0.4764923143705059
+              ]
+            },
+            "new_share": {
+              "users": 42926,
+              "original": 0.7336532637562317,
+              "reranked": 0.7386735311932162,
+              "delta": 0.005020267436984578,
+              "ci95": [
+                0.004730968833269936,
+                0.00530956604069922
+              ]
+            }
+          },
+          "segments": {
+            "0": {
+              "users": 3076,
+              "ndcg@20": 0.0009218069943046362,
+              "categories": 4.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3003,
+              "ndcg@20": 0.012819465920280012,
+              "categories": 1.4342324342324342,
+              "new_share": 0.9724775224775224
+            },
+            "11–50": {
+              "users": 7988,
+              "ndcg@20": 0.014487124053846629,
+              "categories": 2.412118177265899,
+              "new_share": 0.8857724086129194
+            },
+            "51–200": {
+              "users": 15491,
+              "ndcg@20": 0.010324389239136039,
+              "categories": 2.64063004325092,
+              "new_share": 0.750655219159512
+            },
+            "201+": {
+              "users": 13368,
+              "ndcg@20": 0.018241181631176998,
+              "categories": 3.0961250748055056,
+              "new_share": 0.5242369838420108
+            }
+          }
+        },
+        "adaptive": {
+          "ndcg@20": 0.012960677957777876,
+          "categories": 2.8264222149746074,
+          "new_share": 0.743569165540698,
+          "novel_ndcg@20": 0.0012841539580625391,
+          "refill_user_share": 0.10054512416717142,
+          "refill_slots_per_user": 0.2708614825513675,
+          "vs_catboost": {
+            "ndcg@20": {
+              "users": 42926,
+              "original": 0.013173904928258323,
+              "reranked": 0.012960677957777876,
+              "delta": -0.00021322697048044924,
+              "ci95": [
+                -0.0002668880590374586,
+                -0.0001595658819234399
+              ]
+            },
+            "categories": {
+              "users": 42926,
+              "original": 2.284140148161953,
+              "reranked": 2.8264222149746074,
+              "delta": 0.5422820668126543,
+              "ci95": [
+                0.5348635684583227,
+                0.549700565166986
+              ]
+            },
+            "new_share": {
+              "users": 42926,
+              "original": 0.7336532637562317,
+              "reranked": 0.743569165540698,
+              "delta": 0.00991590178446629,
+              "ci95": [
+                0.009442589747736966,
+                0.010389213821195615
+              ]
+            }
+          },
+          "segments": {
+            "0": {
+              "users": 3076,
+              "ndcg@20": 0.0009218069943046362,
+              "categories": 4.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3003,
+              "ndcg@20": 0.012819465920280012,
+              "categories": 1.435897435897436,
+              "new_share": 0.9724608724608725
+            },
+            "11–50": {
+              "users": 7988,
+              "ndcg@20": 0.014398069272394958,
+              "categories": 2.409989984977466,
+              "new_share": 0.8854782173259889
+            },
+            "51–200": {
+              "users": 15491,
+              "ndcg@20": 0.010221648910060804,
+              "categories": 2.6981473113420695,
+              "new_share": 0.7553869989025886
+            },
+            "201+": {
+              "users": 13368,
+              "ndcg@20": 0.01807767705930942,
+              "categories": 3.266232794733692,
+              "new_share": 0.5346536505086774
+            }
+          }
+        }
+      },
+      "test": {
+        "catboost": {
+          "ndcg@20": 0.012606592449137468,
+          "categories": 2.3136007319152476,
+          "new_share": 0.7459474351776766,
+          "novel_ndcg@20": 0.001335079636540548,
+          "refill_user_share": 0.0,
+          "refill_slots_per_user": 0.0,
+          "segments": {
+            "0": {
+              "users": 4663,
+              "ndcg@20": 0.0004677393399853553,
+              "categories": 4.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3544,
+              "ndcg@20": 0.013164585711459108,
+              "categories": 1.312076749435666,
+              "new_share": 0.9714870203160271
+            },
+            "11–50": {
+              "users": 9156,
+              "ndcg@20": 0.013834928637180756,
+              "categories": 1.8189165574486676,
+              "new_share": 0.8897335080821319
+            },
+            "51–200": {
+              "users": 16755,
+              "ndcg@20": 0.010583339082565493,
+              "categories": 2.1367353028946585,
+              "new_share": 0.7437182930468517
+            },
+            "201+": {
+              "users": 13975,
+              "ndcg@20": 0.01813638908208899,
+              "categories": 2.5410375670840786,
+              "new_share": 0.5124508050089446
+            }
+          }
+        },
+        "fixed": {
+          "ndcg@20": 0.012489494769283668,
+          "categories": 2.771234899049758,
+          "new_share": 0.750638346536918,
+          "novel_ndcg@20": 0.0012805289584830654,
+          "refill_user_share": 0.13209822635310753,
+          "refill_slots_per_user": 0.4767845632420519,
+          "vs_catboost": {
+            "ndcg@20": {
+              "users": 48093,
+              "original": 0.012606592449137468,
+              "reranked": 0.012489494769283668,
+              "delta": -0.00011709767985379963,
+              "ci95": [
+                -0.00014786700344905169,
+                -8.632835625854758e-05
+              ]
+            },
+            "categories": {
+              "users": 48093,
+              "original": 2.3136007319152476,
+              "reranked": 2.771234899049758,
+              "delta": 0.4576341671345102,
+              "ci95": [
+                0.45044063637571574,
+                0.4648276978933047
+              ]
+            },
+            "new_share": {
+              "users": 48093,
+              "original": 0.7459474351776766,
+              "reranked": 0.750638346536918,
+              "delta": 0.00469091135924147,
+              "ci95": [
+                0.004425295343652244,
+                0.004956527374830696
+              ]
+            }
+          },
+          "segments": {
+            "0": {
+              "users": 4663,
+              "ndcg@20": 0.0004677393399853553,
+              "categories": 4.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3544,
+              "ndcg@20": 0.013138654858364116,
+              "categories": 1.4012415349887133,
+              "new_share": 0.9714305869074492
+            },
+            "11–50": {
+              "users": 9156,
+              "ndcg@20": 0.013630458472691075,
+              "categories": 2.3662079510703364,
+              "new_share": 0.8897662734818698
+            },
+            "51–200": {
+              "users": 16755,
+              "ndcg@20": 0.0104899394749227,
+              "categories": 2.6440465532676813,
+              "new_share": 0.7488689943300507
+            },
+            "201+": {
+              "users": 13975,
+              "ndcg@20": 0.017985931799676277,
+              "categories": 3.126511627906977,
+              "new_share": 0.5224114490161003
+            }
+          }
+        },
+        "adaptive": {
+          "ndcg@20": 0.012431531433539013,
+          "categories": 2.845174973488865,
+          "new_share": 0.7552887114548896,
+          "novel_ndcg@20": 0.0012380536043261018,
+          "refill_user_share": 0.11018235502048115,
+          "refill_slots_per_user": 0.297548499781673,
+          "vs_catboost": {
+            "ndcg@20": {
+              "users": 48093,
+              "original": 0.012606592449137468,
+              "reranked": 0.012431531433539013,
+              "delta": -0.00017506101559845667,
+              "ci95": [
+                -0.00022035753916920122,
+                -0.00012976449202771213
+              ]
+            },
+            "categories": {
+              "users": 48093,
+              "original": 2.3136007319152476,
+              "reranked": 2.845174973488865,
+              "delta": 0.5315742415736178,
+              "ci95": [
+                0.5245182099331381,
+                0.5386302732140974
+              ]
+            },
+            "new_share": {
+              "users": 48093,
+              "original": 0.7459474351776766,
+              "reranked": 0.7552887114548896,
+              "delta": 0.0093412762772129,
+              "ci95": [
+                0.008900886943157382,
+                0.009781665611268416
+              ]
+            }
+          },
+          "segments": {
+            "0": {
+              "users": 4663,
+              "ndcg@20": 0.0004677393399853553,
+              "categories": 4.0,
+              "new_share": 1.0
+            },
+            "1–10": {
+              "users": 3544,
+              "ndcg@20": 0.013138654858364116,
+              "categories": 1.4051918735891649,
+              "new_share": 0.9714446952595936
+            },
+            "11–50": {
+              "users": 9156,
+              "ndcg@20": 0.013630528514097668,
+              "categories": 2.3766928789864568,
+              "new_share": 0.8896570554827437
+            },
+            "51–200": {
+              "users": 16755,
+              "ndcg@20": 0.010376978503795185,
+              "categories": 2.7012235153685467,
+              "new_share": 0.7534377797672337
+            },
+            "201+": {
+              "users": 13975,
+              "ndcg@20": 0.017921845149669484,
+              "categories": 3.3045438282647583,
+              "new_share": 0.533005366726297
+            }
+          }
+        }
+      }
+    }
+  }
+}
