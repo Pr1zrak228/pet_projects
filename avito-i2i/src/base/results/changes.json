@@ -1,0 +1,11 @@
+{
+  "previous_sha256": "8a9e0853151d1fd9e5c967ea87c643cadb30b3cbd2dcf37211711159f4556da6",
+  "prior_rows_verified": 31038,
+  "lists_changed": 30969,
+  "first_changed": 6173,
+  "sets_changed": 28271,
+  "extra_shortlisted": 345199,
+  "extra_shown": 27879,
+  "queries_with_new": 9325,
+  "local_only": 3890
+}

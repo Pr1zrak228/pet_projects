@@ -1,0 +1,14 @@
+target-version = "py313"
+line-length = 100
+[lint]
+select = ["E4", "E7", "E9", "F", "I", "B023"]
+[lint.per-file-ignores]
+# These two modules register import paths for the earlier standalone pipelines.
+"src/base/batch.py" = ["E402"]
+"src/base/session_intervals.py" = ["E402"]
+[lint.isort]
+section-order = ["future", "standard-library", "torch", "settings", "sessions", "third-party", "first-party", "local-folder"]
+[lint.isort.sections]
+torch = ["torch"]
+settings = ["pipeline_config"]
+sessions = ["batch"]

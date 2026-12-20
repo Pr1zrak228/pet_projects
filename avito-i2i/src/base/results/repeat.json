@@ -1,0 +1,9 @@
+{
+  "cached_graph_and_CT": true,
+  "matched_replay": {
+    "answer.csv": "266c021834706a7279b9f42621fbb8ff773df2b16cccc2271da59e0b6c8b967b",
+    "changes.json": "af978e135a6849f2ebbaa311239bac9bfa2bb4ca28cc6b18e251fa47c9610a1f",
+    "checks.json": "f8b47fe51ca47227e1bb670d5c8252f63f34b6189adb624447900c396ce6a0ca",
+    "answer.sha256": "89a5d95ae6f2658943718defd1dbf36c5f3245c549cc5602786a9cd4caad76f1"
+  }
+}

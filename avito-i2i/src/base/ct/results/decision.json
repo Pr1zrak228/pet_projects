@@ -1,0 +1,24 @@
+{
+  "challenger": "CT",
+  "promote": true,
+  "weights": {
+    "C": 0.75,
+    "M": 0.0,
+    "T": 0.15
+  },
+  "margin": 0.25,
+  "before": "SP",
+  "selected": "CT",
+  "lock_sha256": "7a8fb658cc92e4bcf1519fa72ea2bfb484e9c0a3984abdcc853b40912b567e44",
+  "matched_baseline_queries": 29801,
+  "graph_pool_changed": 0,
+  "audit_days": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ]
+}

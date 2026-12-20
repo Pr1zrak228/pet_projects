@@ -1,0 +1,22 @@
+[
+  {
+    "file": "answer.csv",
+    "bytes": 4158197,
+    "queries": 31038,
+    "items": 310373,
+    "lengths": {
+      "3": 1,
+      "10": 31037
+    },
+    "short_requests": [
+      {
+        "request_id": "r_-1980410388_484156558",
+        "n": 3
+      }
+    ],
+    "invalid_items": 0,
+    "prior_messages": 0,
+    "duplicates": 0,
+    "anchors": 0
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "recomputed_from_raw_history_and_cached_graph_scores": true,
+  "same_sha256": {
+    "metrics.json": "5825b302d2e5c5fd03fc36058be3890a046defd5b4a1ca45f394e3a93730f498",
+    "answer.csv": "8a9e0853151d1fd9e5c967ea87c643cadb30b3cbd2dcf37211711159f4556da6",
+    "audit.json": "4b4dba04bc5f53aaf26287340a9ba87fc312af328b052e05c6517bb3dfd1c7d3",
+    "lock.json": "7a8fb658cc92e4bcf1519fa72ea2bfb484e9c0a3984abdcc853b40912b567e44",
+    "answer.sha256": "03f8eccd1b78b1cbfb846cdccdea7d09e842eaacda49957353359daf2eaeef41",
+    "checks.json": "702faed5923c6009241e951fecc41f6148f50a6341bc87592c34d73847106fa0",
+    "grid.json": "a156062be2d3e9c1a14cf857149d44899a044ea65eccd32b772e075b358f8094",
+    "per_query.npz": "63a11731f3b883ad0a3ded6ff99d4deef57a5a4377c75c11d3402c167886efd7",
+    "decision.json": "e5e270ae5103915c336b8bb72b716f4c7b6ce3fbe2bab1e3c3c40b646b9bf4e1",
+    "changes.json": "12979aaf8cf9a371a50fc4a6f1b38f5f9fd0e4524587218725ad2dbdfc436ced"
+  }
+}

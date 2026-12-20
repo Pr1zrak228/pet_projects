@@ -1,0 +1,16 @@
+{
+  "days": [
+    7,
+    6,
+    5,
+    4
+  ],
+  "queries": 37672,
+  "candidates": 1130158,
+  "hits": 18311,
+  "n_features": 75,
+  "init_bias": -0.6872708136472861,
+  "adaptive_groups": 14910,
+  "lambda_queries": 14910,
+  "lambda_rows": 447298
+}

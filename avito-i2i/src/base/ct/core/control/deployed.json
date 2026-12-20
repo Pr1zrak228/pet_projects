@@ -1,0 +1,186 @@
+{
+  "retriever": "RGHL",
+  "graph_weight_in_retrieval": 0.35,
+  "graph_weight_in_ranking": 0.0,
+  "days": {
+    "3": {
+      "queries": 9867,
+      "buyers": 7847,
+      "relevant": 17916,
+      "seen_at_cutoff": 11676,
+      "baseline": {
+        "ndcg10": 0.16930105265340162,
+        "recall100": 0.42295772160785766,
+        "hits100": 6751,
+        "hits10": 3374
+      },
+      "graph_retrieval": {
+        "ndcg10": 0.16930105265340162,
+        "recall100": 0.4258790008218566,
+        "hits100": 6784,
+        "hits10": 3374
+      },
+      "delta_ndcg10": 0.0,
+      "delta_recall100": 0.0029212792139989285,
+      "changed_ndcg_queries": 0,
+      "recall_up": 104,
+      "recall_down": 69,
+      "ci95": {
+        "ndcg10": [
+          0.0,
+          0.0
+        ],
+        "recall100": [
+          0.0012988957741183478,
+          0.004585476711670655
+        ]
+      },
+      "passed": true,
+      "audit": {
+        "cutoff_seconds": -259200,
+        "queries": 9867,
+        "markets": 1061,
+        "base_features": 205,
+        "graph_fields": 13,
+        "pair_features": 48,
+        "history_shape": [
+          16,
+          32
+        ],
+        "candidate_rows": 4134183,
+        "changed_queries": 0
+      }
+    },
+    "2": {
+      "queries": 9957,
+      "buyers": 7859,
+      "relevant": 17967,
+      "seen_at_cutoff": 11427,
+      "baseline": {
+        "ndcg10": 0.17394971574039905,
+        "recall100": 0.42072659300715537,
+        "hits100": 6617,
+        "hits10": 3416
+      },
+      "graph_retrieval": {
+        "ndcg10": 0.17394971574039905,
+        "recall100": 0.4238950499384751,
+        "hits100": 6651,
+        "hits10": 3416
+      },
+      "delta_ndcg10": 0.0,
+      "delta_recall100": 0.0031684569313197297,
+      "changed_ndcg_queries": 0,
+      "recall_up": 108,
+      "recall_down": 72,
+      "ci95": {
+        "ndcg10": [
+          0.0,
+          0.0
+        ],
+        "recall100": [
+          0.0014045110713214574,
+          0.004934100080054304
+        ]
+      },
+      "passed": true,
+      "audit": {
+        "cutoff_seconds": -172800,
+        "queries": 9957,
+        "markets": 1064,
+        "base_features": 205,
+        "graph_fields": 13,
+        "pair_features": 48,
+        "history_shape": [
+          16,
+          32
+        ],
+        "candidate_rows": 4174004,
+        "changed_queries": 0
+      }
+    },
+    "1": {
+      "queries": 9977,
+      "buyers": 7888,
+      "relevant": 17798,
+      "seen_at_cutoff": 11644,
+      "baseline": {
+        "ndcg10": 0.17696247851207722,
+        "recall100": 0.4315626837731911,
+        "hits100": 6684,
+        "hits10": 3427
+      },
+      "graph_retrieval": {
+        "ndcg10": 0.17696247851207722,
+        "recall100": 0.43464176995391024,
+        "hits100": 6728,
+        "hits10": 3427
+      },
+      "delta_ndcg10": 0.0,
+      "delta_recall100": 0.003079086180719115,
+      "changed_ndcg_queries": 0,
+      "recall_up": 103,
+      "recall_down": 60,
+      "ci95": {
+        "ndcg10": [
+          0.0,
+          0.0
+        ],
+        "recall100": [
+          0.001504780663300826,
+          0.004816630469663448
+        ]
+      },
+      "passed": true,
+      "audit": {
+        "cutoff_seconds": -86400,
+        "queries": 9977,
+        "markets": 1075,
+        "base_features": 205,
+        "graph_fields": 13,
+        "pair_features": 48,
+        "history_shape": [
+          16,
+          32
+        ],
+        "candidate_rows": 4182992,
+        "changed_queries": 0
+      }
+    }
+  },
+  "pooled": {
+    "queries": 29801,
+    "buyers": 19159,
+    "relevant": 53681,
+    "seen_at_cutoff": 34747,
+    "baseline": {
+      "ndcg10": 0.17341919580796827,
+      "recall100": 0.42509309827462516,
+      "hits100": 20052,
+      "hits10": 10217
+    },
+    "graph_retrieval": {
+      "ndcg10": 0.17341919580796827,
+      "recall100": 0.42814979538192743,
+      "hits100": 20163,
+      "hits10": 10217
+    },
+    "delta_ndcg10": 0.0,
+    "delta_recall100": 0.0030566971073022753,
+    "changed_ndcg_queries": 0,
+    "recall_up": 315,
+    "recall_down": 201,
+    "ci95": {
+      "ndcg10": [
+        0.0,
+        0.0
+      ],
+      "recall100": [
+        0.0020973113587732417,
+        0.004050780521490929
+      ]
+    },
+    "passed": true
+  },
+  "promote": true
+}

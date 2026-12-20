@@ -1,0 +1,65 @@
+{
+  "by_day": {
+    "4": {
+      "queries": 0,
+      "positives": 0,
+      "missed": 0,
+      "negative_top10": 0,
+      "groups_with_inversions": 0,
+      "inversions": 0
+    },
+    "5": {
+      "queries": 0,
+      "positives": 0,
+      "missed": 0,
+      "negative_top10": 0,
+      "groups_with_inversions": 0,
+      "inversions": 0
+    },
+    "6": {
+      "queries": 0,
+      "positives": 0,
+      "missed": 0,
+      "negative_top10": 0,
+      "groups_with_inversions": 0,
+      "inversions": 0
+    },
+    "7": {
+      "queries": 0,
+      "positives": 0,
+      "missed": 0,
+      "negative_top10": 0,
+      "groups_with_inversions": 0,
+      "inversions": 0
+    },
+    "8": {
+      "queries": 4433,
+      "positives": 5971,
+      "missed": 2937,
+      "negative_top10": 41296,
+      "groups_with_inversions": 3600,
+      "inversions": 35244
+    },
+    "9": {
+      "queries": 4678,
+      "positives": 6190,
+      "missed": 3162,
+      "negative_top10": 43752,
+      "groups_with_inversions": 3809,
+      "inversions": 37523
+    },
+    "10": {
+      "queries": 4605,
+      "positives": 6164,
+      "missed": 3108,
+      "negative_top10": 42994,
+      "groups_with_inversions": 3780,
+      "inversions": 37223
+    }
+  },
+  "groups": 13716,
+  "rows": 256095,
+  "pairs": 314375,
+  "teacher_max_error": 2.136245642603285e-07,
+  "teacher_check_rows": 2287
+}

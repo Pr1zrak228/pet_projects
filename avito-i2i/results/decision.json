@@ -1,0 +1,17 @@
+{
+  "promote": true,
+  "requested": "strict NDCG@10 gains on all 3 cutoff dates",
+  "baseline": "RDMA",
+  "challenger": "RFN",
+  "release": "RFN",
+  "weights": {
+    "R": 0.8,
+    "S": 0.0,
+    "F": 0.35,
+    "N": 0.0,
+    "L": 0.35,
+    "bonus": 0.0
+  },
+  "lock": "1c524ed634cb1cabfbabbd81ad6e632c5488249f9d39efa99c774a76d429faed",
+  "matched": 29801
+}

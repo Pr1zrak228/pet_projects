@@ -1,0 +1,15 @@
+{
+  "cutoff_seconds": -432000,
+  "queries": 9669,
+  "markets": 1065,
+  "base_features": 205,
+  "graph_fields": 13,
+  "reranking_fields": 48,
+  "pair_features": 48,
+  "history_shape": [
+    16,
+    32
+  ],
+  "candidate_rows": 4049255,
+  "changed_queries": 0
+}

@@ -1,0 +1,72 @@
+{
+  "7": {
+    "before": "a71d2d90f1255366ff08548af61a2b180013b2db971beb5fe3fc16d69c5e914e",
+    "after": "a71d2d90f1255366ff08548af61a2b180013b2db971beb5fe3fc16d69c5e914e",
+    "changed_queries": 0,
+    "queries": 9124,
+    "bytes": 253610704,
+    "cutoff": -604800,
+    "local_seen_checked": 273718,
+    "graph_rows": 3822022
+  },
+  "6": {
+    "before": "13613e3e212d9266073c962424b5617aa64631ba2f46092c6cd2f5e2af4b7f1d",
+    "after": "13613e3e212d9266073c962424b5617aa64631ba2f46092c6cd2f5e2af4b7f1d",
+    "changed_queries": 0,
+    "queries": 9606,
+    "bytes": 267008376,
+    "cutoff": -518400,
+    "local_seen_checked": 288180,
+    "graph_rows": 4024873
+  },
+  "5": {
+    "before": "a967c66ca0ea147afccdcf053911e2bf6066332111262c37048e6f0d530d52ef",
+    "after": "a967c66ca0ea147afccdcf053911e2bf6066332111262c37048e6f0d530d52ef",
+    "changed_queries": 0,
+    "queries": 9669,
+    "bytes": 268759524,
+    "cutoff": -432000,
+    "local_seen_checked": 290070,
+    "graph_rows": 4049255
+  },
+  "4": {
+    "before": "cc3e5c9ecefb3e8ba36cdd57a5a0c5a7c9547585e02ce71da4af0c9ea912bac6",
+    "after": "cc3e5c9ecefb3e8ba36cdd57a5a0c5a7c9547585e02ce71da4af0c9ea912bac6",
+    "changed_queries": 0,
+    "queries": 9273,
+    "bytes": 257752308,
+    "cutoff": -345600,
+    "local_seen_checked": 278190,
+    "graph_rows": 3885388
+  },
+  "3": {
+    "before": "480ca382d1609bdc005a17b279759114a316b43b6683207239c674464435fc52",
+    "after": "480ca382d1609bdc005a17b279759114a316b43b6683207239c674464435fc52",
+    "changed_queries": 0,
+    "queries": 9867,
+    "bytes": 274263132,
+    "cutoff": -259200,
+    "local_seen_checked": 296010,
+    "graph_rows": 4134183
+  },
+  "2": {
+    "before": "a6e9840e49b151db77aca35310002fca01550882b6dd3bcdcee1341b17727b29",
+    "after": "a6e9840e49b151db77aca35310002fca01550882b6dd3bcdcee1341b17727b29",
+    "changed_queries": 0,
+    "queries": 9957,
+    "bytes": 276764772,
+    "cutoff": -172800,
+    "local_seen_checked": 298710,
+    "graph_rows": 4174004
+  },
+  "1": {
+    "before": "b9437ff75e360eb936e3b6dd077cf918d75e9aa77ae251f7b657708ebb1d1489",
+    "after": "b9437ff75e360eb936e3b6dd077cf918d75e9aa77ae251f7b657708ebb1d1489",
+    "changed_queries": 0,
+    "queries": 9977,
+    "bytes": 277320692,
+    "cutoff": -86400,
+    "local_seen_checked": 299310,
+    "graph_rows": 4182992
+  }
+}

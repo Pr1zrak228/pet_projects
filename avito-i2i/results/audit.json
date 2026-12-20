@@ -1,0 +1,51 @@
+{
+  "7": {
+    "same": true,
+    "inputs": 54,
+    "queries": 9124,
+    "cutoff": -604800,
+    "digest": "d826915faa5b3e95ece4c6104667135e6f884de8346199db9f56c114959866ae"
+  },
+  "6": {
+    "same": true,
+    "inputs": 54,
+    "queries": 9606,
+    "cutoff": -518400,
+    "digest": "1124d3f69a96bd7c75d3415f2d24a7973e619f4bf22b0ccd2567143e9e86eb3b"
+  },
+  "5": {
+    "same": true,
+    "inputs": 54,
+    "queries": 9669,
+    "cutoff": -432000,
+    "digest": "c7e54561e2ba5713eda76e80b1ca7245d63f612bb38d9b9a8448076ab9a087d4"
+  },
+  "4": {
+    "same": true,
+    "inputs": 54,
+    "queries": 9273,
+    "cutoff": -345600,
+    "digest": "4dec27bc84bf8cafdfe55b5d98189e504fe39e1c1ec2d6cb38c753b38f1a7d23"
+  },
+  "3": {
+    "same": true,
+    "inputs": 54,
+    "queries": 9867,
+    "cutoff": -259200,
+    "digest": "319e8c1ca4f637b53070debba255db6867e46daf8fe56e622714277513609c87"
+  },
+  "2": {
+    "same": true,
+    "inputs": 54,
+    "queries": 9957,
+    "cutoff": -172800,
+    "digest": "a84e8eb5b528d841c6f53776fd30abba18deccd4b413651de9b3baff3827edf8"
+  },
+  "1": {
+    "same": true,
+    "inputs": 54,
+    "queries": 9977,
+    "cutoff": -86400,
+    "digest": "597f87998b07e644135c200213ed3a29e3843190fc5f0ba5a0c6e7468e2a2246"
+  }
+}

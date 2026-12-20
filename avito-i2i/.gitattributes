@@ -1,0 +1,13 @@
+*.npz binary
+*.pt binary
+*.cbm binary
+*.sha256 text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+# Keep recorded training artifacts folded in the GitHub code review.
+**/models/** linguist-generated=true
+**/frozen/** linguist-generated=true
+**/results/*.json linguist-generated=true
+**/reports/*.json linguist-generated=true

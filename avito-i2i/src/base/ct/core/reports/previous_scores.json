@@ -1,0 +1,20 @@
+{
+  "3": {
+    "queries": 9867,
+    "shortlist_rows": 986604,
+    "max_logit_error": 0.0,
+    "label_differences": 0
+  },
+  "2": {
+    "queries": 9957,
+    "shortlist_rows": 995686,
+    "max_logit_error": 0.0,
+    "label_differences": 0
+  },
+  "1": {
+    "queries": 9977,
+    "shortlist_rows": 997626,
+    "max_logit_error": 0.0,
+    "label_differences": 0
+  }
+}

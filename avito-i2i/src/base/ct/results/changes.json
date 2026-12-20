@@ -1,0 +1,14 @@
+{
+  "queries": 31038,
+  "previous_csv_sha256": "48d3f2d40a959d8cc680d5e5c92f57e25930a6052c6272c5657145b606b0af80",
+  "previous_rows_verified": 31038,
+  "changed_lists": 30102,
+  "changed_first": 1294,
+  "changed_sets": 20998,
+  "changed_pool": 0,
+  "empty_local": 73,
+  "empty_with_outside": 71,
+  "outside_queries": 27148,
+  "short_local": 16817,
+  "short_with_outside": 14179
+}

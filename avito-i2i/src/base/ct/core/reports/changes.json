@@ -1,0 +1,9 @@
+{
+  "policy": "SP",
+  "queries": 31038,
+  "changed_lists": 30497,
+  "changed_sets": 20953,
+  "changed_first": 0,
+  "changed_top100_sets": 0,
+  "baseline_csv_checked": true
+}

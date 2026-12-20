@@ -1,0 +1,8 @@
+{
+ "early_base": [10,9,8], "pilot_train": [7,6], "pilot_eval": [5,4],
+ "fit": [7,6,5,4], "evaluate": [3,2,1], "candidate_limit":100,
+ "gate":0.35, "specialist":0.2, "top":30,
+ "residual":0.35, "lambda":0.15, "adaptive":0.5,
+ "primary":"SP",
+ "promotion":"First compare the prespecified SP against deployed B on each of 3,2,1. Compare each protected extension to SP on 5 and 4 using earlier models. For extensions with both gains positive and pooled paired buyer z > 1.96 take the largest pooled gain. Only upgrade SP if this one frozen extension also beats SP and B on all 3 evaluation days with recall preserved. No search on 3,2,1."
+}

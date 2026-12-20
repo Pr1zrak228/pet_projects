@@ -1,0 +1,65 @@
+{
+  "7": {
+    "before": "6c2d20736a941090e8e42c06bcf6d5dd87ae8eaf594a961ec2238f49c98fdb1e",
+    "after": "6c2d20736a941090e8e42c06bcf6d5dd87ae8eaf594a961ec2238f49c98fdb1e",
+    "same": true,
+    "queries": 9124,
+    "cutoff": -604800,
+    "graph_ids": 912314,
+    "added": 287533
+  },
+  "6": {
+    "before": "a276cf9c4ce2fd20b9823a88be9234ed632d69c369567631061fea7c74d1492c",
+    "after": "a276cf9c4ce2fd20b9823a88be9234ed632d69c369567631061fea7c74d1492c",
+    "same": true,
+    "queries": 9606,
+    "cutoff": -518400,
+    "graph_ids": 960521,
+    "added": 303239
+  },
+  "5": {
+    "before": "e16d2e27a7c1b5acd6a11707b825ece06c569f477dee80b80e192120745677c7",
+    "after": "e16d2e27a7c1b5acd6a11707b825ece06c569f477dee80b80e192120745677c7",
+    "same": true,
+    "queries": 9669,
+    "cutoff": -432000,
+    "graph_ids": 966703,
+    "added": 304768
+  },
+  "4": {
+    "before": "1768d41e55cf9b54a0667aaf5ee8c80c20a7932bb0c54610aea395ce1d934296",
+    "after": "1768d41e55cf9b54a0667aaf5ee8c80c20a7932bb0c54610aea395ce1d934296",
+    "same": true,
+    "queries": 9273,
+    "cutoff": -345600,
+    "graph_ids": 927206,
+    "added": 292461
+  },
+  "3": {
+    "before": "ad6b1b866d22919090cbdce789abff2e8ff5381acb50ad54a77f024ab62361ee",
+    "after": "ad6b1b866d22919090cbdce789abff2e8ff5381acb50ad54a77f024ab62361ee",
+    "same": true,
+    "queries": 9867,
+    "cutoff": -259200,
+    "graph_ids": 986604,
+    "added": 311733
+  },
+  "2": {
+    "before": "f851adcb0eeff6846c2254daa115f2d3cb0798bd69b462393ff0b85cb897ba4d",
+    "after": "f851adcb0eeff6846c2254daa115f2d3cb0798bd69b462393ff0b85cb897ba4d",
+    "same": true,
+    "queries": 9957,
+    "cutoff": -172800,
+    "graph_ids": 995686,
+    "added": 314147
+  },
+  "1": {
+    "before": "28589b3d8ba5023c5985254d525ea5b61675dfcac6ab788006a1a491b8f51548",
+    "after": "28589b3d8ba5023c5985254d525ea5b61675dfcac6ab788006a1a491b8f51548",
+    "same": true,
+    "queries": 9977,
+    "cutoff": -86400,
+    "graph_ids": 997626,
+    "added": 314379
+  }
+}

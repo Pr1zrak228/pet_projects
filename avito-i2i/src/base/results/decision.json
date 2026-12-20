@@ -1,0 +1,20 @@
+{
+  "baseline": "CT",
+  "promote": true,
+  "challenger": "RDMA",
+  "policy": {
+    "A": "S0.5",
+    "R": 0.05,
+    "D": 0.32,
+    "M": 0.05,
+    "cost": 0.6
+  },
+  "selected": "RDMA",
+  "lock_hash": "c56b4a1fd6bdade86d9a416a6a401c993f40c9bc9ddc1de55d52ee8bdb646fb2",
+  "checked_baseline": 29801,
+  "days": [
+    3,
+    2,
+    1
+  ]
+}
