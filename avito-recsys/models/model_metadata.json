@@ -1,0 +1,85 @@
+{
+  "training_data": "Avito ML Cup 2026, Kaggle mirror version 4",
+  "format": "CatBoost native binary (CBM)",
+  "catboost_version": "1.2.10",
+  "task": "Pairwise offline ranking of candidate listings per user and time cutoff",
+  "feature_order": [
+    "retrieval_rank",
+    "als_rank",
+    "region_rank",
+    "seen",
+    "pair_events",
+    "pair_contacts",
+    "pair_last_days",
+    "pair_last_contact_days",
+    "item_users",
+    "item_events",
+    "item_contact_users",
+    "item_events_3d",
+    "item_first_days",
+    "item_last_days",
+    "item_contact_user_rate",
+    "user_items",
+    "user_contacts",
+    "category_affinity",
+    "region_affinity",
+    "top_category_share_item",
+    "top_region_share_item"
+  ],
+  "data_cutoffs": {
+    "train": "2026-03-25",
+    "validation": "2026-04-01",
+    "test": "2026-04-08"
+  },
+  "training_parameters": {
+    "loss_function": "PairLogit:max_pairs=100",
+    "eval_metric": "NDCG:top=20;type=Base",
+    "iterations": 240,
+    "depth": 6,
+    "learning_rate": 0.12,
+    "l2_leaf_reg": 6,
+    "random_seed": 42,
+    "thread_count": 5,
+    "allow_writing_files": false
+  },
+  "models": {
+    "hybrid": {
+      "file": "catboost_hybrid.cbm",
+      "sha256": "c7c1af44ed4143ba2f2d17abe4fa46f4d7a46851747276daa82dcea668517060",
+      "trees": 221,
+      "training": {
+        "groups": 14332,
+        "rows": 2866400,
+        "positives": 28674
+      },
+      "test_ndcg_at_20": 0.07072207839200591,
+      "test_novel_ndcg_at_20": 0.00037567769368699705
+    },
+    "hybrid_for_novelty": {
+      "file": "catboost_hybrid_for_novelty.cbm",
+      "sha256": "d88fe6715f32ebc74cd941de90cb8bf7266827d1a062946e1e7a19bc4b9797a4",
+      "trees": 120,
+      "training": {
+        "groups": 3743,
+        "rows": 748600,
+        "positives": 6830
+      },
+      "test_ndcg_at_20": 0.012606592449137468,
+      "test_novel_ndcg_at_20": 0.001335079636540548
+    }
+  },
+  "answer": {
+    "file": "answer.csv",
+    "sha256": "9faacfcb2da3a47bee859d1f25ed6693778ef5ec832a661c698ddc9079ba60aa",
+    "pool": "hybrid",
+    "method": "adaptive",
+    "settings": {
+      "cap": 10,
+      "strength": 0.85
+    },
+    "rows": 20,
+    "full_test_users": 48093,
+    "slate_size": 20,
+    "sample_selection": "Evenly spaced in the stored user-ID order. Selected independently of labels."
+  }
+}

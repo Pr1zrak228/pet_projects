@@ -9,3 +9,5 @@ __pycache__/
 *.npz
 *.npy
 *.cbm
+!/models/catboost_hybrid.cbm
+!/models/catboost_hybrid_for_novelty.cbm
