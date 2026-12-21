@@ -1,0 +1,5 @@
+-r pipeline/requirements.txt
+matplotlib==3.10.8
+matplotlib-inline==0.2.1
+ipykernel==7.1.0
+jupyterlab==4.5.3
